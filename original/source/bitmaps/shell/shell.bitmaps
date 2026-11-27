@@ -1,0 +1,49 @@
+#include "../../utils.h"
+#include "../../coord.h"
+#include "../../physical.h"
+#include "../../actual.h"
+#include "shell"
+#include "shell_mask"
+
+
+Size Shell::get_size() 
+{
+  return context.movingContext.sizes[CO_air];
+}
+
+
+ShotXdata Shell::xdata;
+
+
+const ShotContext Shell::context = 
+{/** ShotContext **/
+  50, /* damage */
+  13, /* speed */
+
+  {/** MovingContext **/
+    "black",False,
+    "gray",True,
+    
+    /* animMax */
+    {0,0,0,0,1},
+    
+    /* sizes */
+    {{0,0},{0,0},{0,0},{0,0},{6,6},},
+
+    /* offsets */
+    {{0,0},{0,0},{0,0},{0,0},{0,0},},
+    
+    /* pixmapBits */
+    {{0},{0},{0},{0},{(char *)shell_bits},},
+    
+    /* maskBits */
+    {{0},{0},{0},{0},{(char *)shell_mask_bits},},
+
+    {/* PhysicalContext */
+      1, /* health */
+      0, /* mass */
+      A_Shell, /* classId */
+      "shell", /* clas */
+    },
+  },
+};

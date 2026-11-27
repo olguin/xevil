@@ -1,0 +1,6 @@
+_XSERVTransmkdir: ERROR: Owner of /tmp/.X11-unix must be set to root
+_XSERVTransSocketUNIXCreateListener: mkdir(/tmp/.X11-unix) failed, errno = 1
+_XSERVTransMakeAllCOTSServerListeners: failed to create listener for local
+(EE) 
+Fatal server error:
+(EE) Cannot establish any listening sockets - Make sure an X server isn't already running(EE) 

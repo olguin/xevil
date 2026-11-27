@@ -1,0 +1,465 @@
+[ 14%] Building CXX object CMakeFiles/xevil15_core.dir/Users/juanpablo/jp/projects/xevil/modern/actual.C.o
+[ 14%] Building CXX object CMakeFiles/xevil15_core.dir/Users/juanpablo/jp/projects/xevil/modern/intel.C.o
+[ 21%] Building CXX object CMakeFiles/sdl_drawing.dir/drawing.cpp.o
+[ 28%] Building CXX object CMakeFiles/xevil15_core.dir/Users/juanpablo/jp/projects/xevil/modern/locator.C.o
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:44:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/n_protection/n_protection.bitmaps:11:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   11 |   "steelblue", /* colorName */
+      |   ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:45:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/t_protection/t_protection.bitmaps:12:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   12 |   "yellow", /* colorName */
+      |   ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:47:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/shell/shell.bitmaps:24:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |     "black",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:48:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/swap_shell/swap_shell.bitmaps:27:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |     "black",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:49:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/lance/lance.bitmaps:25:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   25 |     "black",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:50:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/laser/laser.bitmaps:23:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |     "green4",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:51:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/frog_shell/frog_shell.bitmaps:29:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   29 |     "black",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:52:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/fireball/fireball.bitmaps:26:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   26 |     "",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:53:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/missile/missile.bitmaps:59:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   59 |     "black",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:54:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/star/star.bitmaps:26:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   26 |     "black",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:56:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/trapdoor/trapdoor.bitmaps:24:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |   "black",True,
+      |   ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:57:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/home/home.bitmaps:21:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   21 |   "brown",False,
+      |   ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:58:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/grenade/grenade.bitmaps:31:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   31 |     "black",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:59:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/egg/egg.bitmaps:35:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   35 |     "green4",True,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:60:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/xit/xit.bitmaps:19:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   19 |       "black",False,
+      |       ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:61:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/flag/flag.bitmaps:19:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   19 |       "black",False,
+      |       ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:63:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/rock/rock.bitmaps:21:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   21 |       "black",False,
+      |       ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:64:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/weight/weight.bitmaps:23:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |       "black",False,
+      |       ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:65:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/altar_of_sin/altar_of_sin.bitmaps:24:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |       "black",False,
+      |       ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:66:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/doppel/doppel.bitmaps:23:2: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |         "purple",False,
+      |         ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:67:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/cloak/cloak.bitmaps:24:2: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |         "black",False,
+      |         ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:68:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/transmogifier/transmogifier.bitmaps:23:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |           "black",True,
+      |           ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:69:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/med_kit/med_kit.bitmaps:24:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |           "red",True,
+      |           ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:70:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/n_shield/n_shield.bitmaps:27:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |             "black",False,
+      |             ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:71:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/t_shield/t_shield.bitmaps:27:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |             "black",False,
+      |             ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:72:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/bomb/bomb.bitmaps:47:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   47 |   "white",
+      |   ^
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/bomb/bomb.bitmaps:72:2: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   72 |         "",False, 
+      |         ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:74:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/chainsaw/chainsaw.bitmaps:55:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   55 |   "gray70", /* unheldColorName */
+      |   ^
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/chainsaw/chainsaw.bitmaps:67:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   67 |           "black",False,
+      |           ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:75:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/pistol/pistol.bitmaps:26:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   26 |           "black",False,
+      |           ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:76:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/m_gun/m_gun.bitmaps:29:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   29 |           "black",False,
+      |           ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:77:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/lancer/lancer.bitmaps:29:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   29 |           "black",False,
+      |           ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:78:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/f_thrower/f_thrower.bitmaps:32:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   32 |           "black",False,
+      |           ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:79:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/launcher/launcher.bitmaps:30:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   30 |           "black",False,
+      |           ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:80:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/grenades/grenades.bitmaps:30:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   30 |           "gray60",False,
+      |           ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:81:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/shotgun/shotgun.bitmaps:31:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   31 |           "brown",False,
+      |           ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:82:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/stars/stars.bitmaps:27:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |           "black",False,
+      |           ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:83:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/swapper/swapper.bitmaps:33:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   33 |             "black",False,
+      |             ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:84:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/frog_gun/frog_gun.bitmaps:30:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   30 |             "black",False,
+      |             ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:86:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/enforcer/enforcer.bitmaps:57:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   57 |     "black",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:87:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/frog/frog.bitmaps:59:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   59 |     "black", False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:88:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/hero/hero.bitmaps:101:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  101 |     "black",False,
+      |     ^
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/hero/hero.bitmaps:213:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  213 |   "tan", /* colorName */
+      |   ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:89:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/ninja/ninja.bitmaps:135:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  135 |     "black",False,
+      |     ^
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/ninja/ninja.bitmaps:252:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  252 |   "orange", /* colorName */
+      |   ^
+[ 35%] Building CXX object CMakeFiles/xevil15_core.dir/Users/juanpablo/jp/projects/xevil/modern/world.C.o
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:90:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/alien/alien.bitmaps:72:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   72 |     "black",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:91:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/hugger/hugger.bitmaps:86:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   86 |     "black",False,
+      |     ^
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/hugger/hugger.bitmaps:222:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  222 |     "black",True,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:92:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/chopper_boy/chopper_boy.bitmaps:63:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   63 |     "Green4",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:93:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/lemming/lemming.bitmaps:64:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   64 |     "green4",False, 
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:94:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/fire_demon/fire_demon.bitmaps:71:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   71 |     "red4",False,
+      |     ^
+In file included from /Users/juanpablo/jp/projects/xevil/modern/actual.C:95:
+/Users/juanpablo/jp/projects/xevil/modern/bitmaps/walker/walker.bitmaps:86:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   86 |     "black",False,
+      |     ^
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:180:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  180 |   ostrstream msg;
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:399:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  399 |           ostrstream str;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:451:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  451 |       ostrstream msg;
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:507:31: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  507 |     new Neutral(world,locator,"Slave",&ops,
+      |                               ^
+[ 42%] Building CXX object CMakeFiles/xevil15_core.dir/Users/juanpablo/jp/projects/xevil/modern/physical.C.o
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:795:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  795 |       ostrstream msg;
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:821:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  821 |           ostrstream msg;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:996:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  996 |       if (p = locator->lookup(frogGun))
+      |           ~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:996:13: note: place parentheses around the assignment to silence this warning
+  996 |       if (p = locator->lookup(frogGun))
+      |             ^                         
+      |           (                           )
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:996:13: note: use '==' to turn this assignment into an equality comparison
+  996 |       if (p = locator->lookup(frogGun))
+      |             ^
+      |             ==
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:1226:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1226 |       ostrstream str(lemmingStr,20);
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:1404:27: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1404 |                 intel = new Neutral(w,l,"Hugger",
+      |                                         ^
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:1411:25: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1411 |                 intel = new Enemy(w,l,"Hugger",
+      |                                       ^
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:1563:9: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 1563 |   if (p = locator->lookup(id))
+      |       ~~^~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:1563:9: note: place parentheses around the assignment to silence this warning
+ 1563 |   if (p = locator->lookup(id))
+      |         ^                    
+      |       (                      )
+/Users/juanpablo/jp/projects/xevil/modern/actual.C:1563:9: note: use '==' to turn this assignment into an equality comparison
+ 1563 |   if (p = locator->lookup(id))
+      |         ^
+      |         ==
+[ 50%] Linking CXX static library libsdl_drawing.a
+63 warnings generated.
+[ 57%] Building CXX object CMakeFiles/xevil15_core.dir/Users/juanpablo/jp/projects/xevil/modern/coord.C.o
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:344:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  344 |           ostrstream str;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+[ 57%] Built target sdl_drawing
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:1703:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1703 |   ostrstream msg;
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:2353:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2353 |       ostrstream msg;
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:2402:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2402 |       ostrstream msg;
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:2416:19: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 2416 |   if (killerIntel = locator->lookup(killerIntelId))
+      |       ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:2416:19: note: place parentheses around the assignment to silence this warning
+ 2416 |   if (killerIntel = locator->lookup(killerIntelId))
+      |                   ^                               
+      |       (                                           )
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:2416:19: note: use '==' to turn this assignment into an equality comparison
+ 2416 |   if (killerIntel = locator->lookup(killerIntelId))
+      |                   ^
+      |                   ==
+[ 64%] Building CXX object CMakeFiles/xevil15_core.dir/Users/juanpablo/jp/projects/xevil/modern/area.C.o
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3025:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3025 |       if (ret = locator->lookup(weapons[n]))
+      |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3025:15: note: place parentheses around the assignment to silence this warning
+ 3025 |       if (ret = locator->lookup(weapons[n]))
+      |               ^                            
+      |           (                                )
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3025:15: note: use '==' to turn this assignment into an equality comparison
+ 3025 |       if (ret = locator->lookup(weapons[n]))
+      |               ^
+      |               ==
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3043:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3043 |       if (ret = locator->lookup(items[n]))
+      |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3043:15: note: place parentheses around the assignment to silence this warning
+ 3043 |       if (ret = locator->lookup(items[n]))
+      |               ^                          
+      |           (                              )
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3043:15: note: use '==' to turn this assignment into an equality comparison
+ 3043 |       if (ret = locator->lookup(items[n]))
+      |               ^
+      |               ==
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3061:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3061 |       if (ret = locator->lookup(weapons[weaponCurrent]))
+      |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3061:15: note: place parentheses around the assignment to silence this warning
+ 3061 |       if (ret = locator->lookup(weapons[weaponCurrent]))
+      |               ^                                        
+      |           (                                            )
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3061:15: note: use '==' to turn this assignment into an equality comparison
+ 3061 |       if (ret = locator->lookup(weapons[weaponCurrent]))
+      |               ^
+      |               ==
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3094:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3094 |       if (ret = locator->lookup(items[itemCurrent]))
+      |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3094:15: note: place parentheses around the assignment to silence this warning
+ 3094 |       if (ret = locator->lookup(items[itemCurrent]))
+      |               ^                                    
+      |           (                                        )
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3094:15: note: use '==' to turn this assignment into an equality comparison
+ 3094 |       if (ret = locator->lookup(items[itemCurrent]))
+      |               ^
+      |               ==
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3152:10: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3152 |           if (p = locator->lookup(weapons[weaponCurrent]))
+      |               ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3152:10: note: place parentheses around the assignment to silence this warning
+ 3152 |           if (p = locator->lookup(weapons[weaponCurrent]))
+      |                 ^                                        
+      |               (                                          )
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3152:10: note: use '==' to turn this assignment into an equality comparison
+ 3152 |           if (p = locator->lookup(weapons[weaponCurrent]))
+      |                 ^
+      |                 ==
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3191:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3191 |           if (weapon = locator->lookup(weapons[weaponCurrent]))
+      |               ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3191:15: note: place parentheses around the assignment to silence this warning
+ 3191 |           if (weapon = locator->lookup(weapons[weaponCurrent]))
+      |                      ^                                        
+      |               (                                               )
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3191:15: note: use '==' to turn this assignment into an equality comparison
+ 3191 |           if (weapon = locator->lookup(weapons[weaponCurrent]))
+      |                      ^
+      |                      ==
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3239:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3239 |           if (item = locator->lookup(items[itemCurrent]))
+      |               ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3239:13: note: place parentheses around the assignment to silence this warning
+ 3239 |           if (item = locator->lookup(items[itemCurrent]))
+      |                    ^                                    
+      |               (                                         )
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3239:13: note: use '==' to turn this assignment into an equality comparison
+ 3239 |           if (item = locator->lookup(items[itemCurrent]))
+      |                    ^
+      |                    ==
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3268:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3268 |       if (p = locator->lookup(weapons[n]))
+      |           ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3268:13: note: place parentheses around the assignment to silence this warning
+ 3268 |       if (p = locator->lookup(weapons[n]))
+      |             ^                            
+      |           (                              )
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3268:13: note: use '==' to turn this assignment into an equality comparison
+ 3268 |       if (p = locator->lookup(weapons[n]))
+      |             ^
+      |             ==
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3301:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3301 |       if (p = locator->lookup(items[n]))
+      |           ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3301:13: note: place parentheses around the assignment to silence this warning
+ 3301 |       if (p = locator->lookup(items[n]))
+      |             ^                          
+      |           (                            )
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3301:13: note: use '==' to turn this assignment into an equality comparison
+ 3301 |       if (p = locator->lookup(items[n]))
+      |             ^
+      |             ==
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3462:18: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3462 |       if (weapon = locator->lookup(weapons[n]))
+      |           ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3462:18: note: place parentheses around the assignment to silence this warning
+ 3462 |       if (weapon = locator->lookup(weapons[n]))
+      |                  ^                            
+      |           (                                   )
+/Users/juanpablo/jp/projects/xevil/modern/physical.C:3462:18: note: use '==' to turn this assignment into an equality comparison
+ 3462 |       if (weapon = locator->lookup(weapons[n]))
+      |                  ^
+      |                  ==
+[ 71%] Building CXX object CMakeFiles/drawing-test.dir/tests/drawing.cpp.o
+15 warnings generated.
+[ 78%] Linking CXX executable drawing-test
+[ 85%] Building CXX object CMakeFiles/xevil15_core.dir/Users/juanpablo/jp/projects/xevil/modern/utils.C.o
+[ 85%] Built target drawing-test
+[ 85%] Built target xevil15_core
+[ 92%] Building CXX object CMakeFiles/xevil-sdl3.dir/main.cpp.o
+[100%] Linking CXX executable xevil-sdl3
+[100%] Built target xevil-sdl3

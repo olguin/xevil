@@ -1,0 +1,55 @@
+#include "../../utils.h"
+#include "../../physical.h"
+#include "n_shield"
+#include "n_shield_mask"
+
+
+Size NShield::get_size_max() 
+{
+  Size ret;
+  ret.width = 7;
+  ret.height = 7;
+  return ret;
+}
+
+ShieldXdata NShield::xdata;
+
+const ShieldContext NShield::context = 
+{ /** ShieldContext **/
+  { /** AutoUseContext **/
+    False, /* humansOnly */
+
+    { /** ItemContext **/
+      True, /* persists */
+	
+	{ /** FallingContext **/
+	  {/** MovingContext **/
+	    "black",False,
+	      "steelblue",False,
+	      
+	      /* animMax */
+	      {0,0,0,0,1},
+	      
+	      /* sizes */
+	      {{0,0},{0,0},{0,0},{0,0},{7,7},},
+	      
+	      /* offsets */
+	      {{0,0},{0,0},{0,0},{0,0},{0,0},},
+	      
+	      /* pixmapBits */
+	      {{0},{0},{0},{0},{(char *)n_shield_bits},},
+	      
+	      /* maskBits */
+	      {{0},{0},{0},{0},{(char *)n_shield_mask_bits},},
+	      
+	      { /** PhysicalContext **/
+		10, /* health */
+		  10, /* mass */
+		  A_NShield, /* classId */
+		  "n-shield", /* clas */
+		},
+	    },
+	  },
+      },
+    },
+};

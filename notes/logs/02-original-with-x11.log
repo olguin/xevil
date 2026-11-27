@@ -1,0 +1,6 @@
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o main.o -c main.C 
+main.C:44:10: fatal error: 'iostream.h' file not found
+   44 | #include <iostream.h>
+      |          ^~~~~~~~~~~~
+1 error generated.
+make: *** [main.o] Error 1

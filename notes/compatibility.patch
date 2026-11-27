@@ -1,0 +1,592 @@
+--- a/actual.C
++++ b/actual.C
+@@ -30,7 +30,7 @@
+ 
+ 
+ // Include Files
+-#include <strstream.h>
++#include <strstream>
+ 
+ #include "utils.h"
+ #include "coord.h"
+--- a/area.C
++++ b/area.C
+@@ -34,7 +34,7 @@
+ #include <stdlib.h> // For the abs() function.
+ #include <limits.h> // For INT_MAX
+ }
+-#include <iostream.h>
++#include <iostream>
+ #include "utils.h"
+ #include "coord.h"
+ #include "area.h"
+--- a/game.C
++++ b/game.C
+@@ -34,8 +34,8 @@
+ #include <stdio.h>
+ }
+ 
+-#include <strstream.h>
+-#include <iomanip.h>
++#include <strstream>
++#include <iomanip>
+ 
+ #include "utils.h"
+ #include "coord.h"
+@@ -907,7 +907,7 @@
+ 	      str << "[" << level << "] BONUS LEVEL\nfrogs remaining: " 
+ 		<< remaining << ends;
+ 	      ui.set_level(str.str());
+-	      delete str.str();
++	      delete [] str.str();
+ 
+ 	      // Will only be called once per level.
+ 	      if (frogsRemaining == 0)
+@@ -955,7 +955,7 @@
+ 	      levelStr << "[" << level << "] COLLECT " << SCENARIO_FLAG_FLAGS
+ 		<< " FLAGS\nremaining: " << flagsRemaining << ends;
+ 	      ui.set_level(levelStr.str()); 
+-	      delete levelStr.str();
++	      delete [] levelStr.str();
+ 	    }
+ 	}
+       else if (!newLevelTime && scenario == LEMMINGS)
+@@ -1001,7 +1001,7 @@
+ 		    << " dead: " << lemDead
+ 		      << ends;
+ 	      ui.set_level(levelStr.str()); 
+-	      delete levelStr.str();
++	      delete [] levelStr.str();
+ 	    }
+ 
+ 	  // New level if enough lemmings are safe or too many are dead.
+@@ -1626,8 +1626,8 @@
+ 
+   ui.set_level_title(lTitleStr.str());
+   ui.set_level(lStr.str());
+-  delete lTitleStr.str();
+-  delete lStr.str();
++  delete [] lTitleStr.str();
++  delete [] lStr.str();
+ 
+   levelTitleTime = True;
+   levelTitleTimer.set();
+@@ -1721,7 +1721,7 @@
+ 		    if (keysym != NoSymbol)
+ 		      right[n][which] = keysym;
+ 		  }
+-		delete option;
++		delete [] option;
+ 	      }
+ 	      
+ 	      { // Left Keys.
+@@ -1742,7 +1742,7 @@
+ 		    if (keysym != NoSymbol)
+ 		      left[n][which] = keysym;
+ 		  }
+-		delete option;
++		delete [] option;
+ 	      }
+ 	    }
+ 	ui.set_keyset(dpyNum,KEYSET_DEFAULT,right,left);
+@@ -1971,7 +1971,7 @@
+ 
+   // Delete memory for "-name" strings.
+   for (n = 0; n < Locator::HUMANS_MAX; n++)
+-    delete dashName[n].str();
++    delete [] dashName[n].str();
+ }
+ 
+ 
+@@ -2025,7 +2025,7 @@
+ 
+   for (n = 0; n < UI_VIEWPORTS_MAX; n++)
+     for (int which = 0; which < 2; which++)
+-      delete dashDisplay[n][which].str();
++      delete [] dashDisplay[n][which].str();
+ 
+   return displayNames;
+ }
+@@ -2077,7 +2077,7 @@
+       
+       assert(human);
+       if (polCorrect)
+-	delete namePc.str();
++	delete [] namePc.str();
+ 
+       locator.register_human(human);
+       ui.register_intel(vn,human);
+@@ -2280,7 +2280,7 @@
+   name << "Machine-" << (enemyNameCount++) << ends;
+   EnemyP enemy = new Enemy(&world,&locator,name.str(),&ops,opMask);
+   assert(enemy);
+-  delete name.str();
++  delete [] name.str();
+   locator.register_enemy(enemy);
+ 
+   locator.add(obj);
+@@ -2323,7 +2323,7 @@
+ 	    EnemyP enemy = new Enemy(&world,&locator,name.str(),
+ 					   &ops,ITharmless);
+ 	    assert(enemy);
+-	    delete name.str();
++	    delete [] name.str();
+ 	    locator.register_enemy(enemy);
+ 	    
+ 	    Pos pos = world.empty_rect(Hero::get_size_max());
+@@ -2355,7 +2355,7 @@
+ 	    EnemyP enemy = new Enemy(&world,&locator,name.str(),
+ 					   &ops,ITpsychotic);
+ 	    assert(enemy);
+-	    delete name.str();
++	    delete [] name.str();
+ 	    locator.register_enemy(enemy);
+ 	    
+ 	    Pos pos = world.empty_rect(Frog::get_size_max());
+@@ -2392,7 +2392,7 @@
+ 	    EnemyP enemy = new Enemy(&world,&locator,name.str(),
+ 					   &ops,ITclassFriends|ITpsychotic);
+ 	    assert(enemy);
+-	    delete name.str();
++	    delete [] name.str();
+ 	    locator.register_enemy(enemy);
+ 	    
+ 	    Pos pos = world.empty_rect(Enforcer::get_size_max());
+@@ -2414,7 +2414,7 @@
+ 	    EnemyP enemy = new Enemy(&world,&locator,name.str(),
+ 					   &ops,ITclassFriends);
+ 	    assert(enemy);
+-	    delete name.str();
++	    delete [] name.str();
+ 	    locator.register_enemy(enemy);
+ 	    
+ 	    Pos pos = world.empty_rect(Ninja::get_size_max());
+@@ -2451,7 +2451,7 @@
+ 	    EnemyP enemy = new Enemy(&world,&locator,name.str(),
+ 					   NULL,ITnone);
+ 	    assert(enemy);
+-	    delete name.str();
++	    delete [] name.str();
+ 	    locator.register_enemy(enemy);
+ 	    
+ 	    Pos pos(32 + Utils::choose(16 * 36),16 * 12);
+@@ -2488,7 +2488,7 @@
+ 	    EnemyP enemy = new Enemy(&world,&locator,name.str(),
+ 					   &ops,ITclassFriends);
+ 	    assert(enemy);
+-	    delete name.str();
++	    delete [] name.str();
+ 	    locator.register_enemy(enemy);
+ 	    
+ 	    PhysicalP obj;
+--- a/game.h
++++ b/game.h
+@@ -35,7 +35,7 @@
+ extern "C" {
+ #include <time.h>
+ }
+-#include <iostream.h>
++#include <iostream>
+ #include "utils.h"
+ #include "ui.h"
+ #include "world.h"
+--- a/locator.C
++++ b/locator.C
+@@ -418,7 +418,7 @@
+   // Delete all messages remaining in the queue.
+   while (head != tail)
+     {
+-      delete messages[head];
++      delete [] messages[head];
+       head = (head + 1) % OL_MESSAGES_MAX;
+     }
+ 
+@@ -557,7 +557,7 @@
+ {
+   if (messagesIgnore)
+     {
+-      delete msg;
++      delete [] msg;
+       return;
+     }
+ 
+@@ -568,7 +568,7 @@
+     }
+   else
+     {
+-      delete msg;
++      delete [] msg;
+ //    cout << "Warning: Message queue overflow.  Discarding message." << endl;
+     }
+ }
+--- a/locator.h
++++ b/locator.h
+@@ -46,7 +46,7 @@
+ 
+ 
+ // Include Files
+-#include <iostream.h>
++#include <iostream>
+ 
+ #include "utils.h"
+ #include "coord.h"
+--- a/main.C
++++ b/main.C
+@@ -41,7 +41,7 @@
+ }
+ #endif
+ 
+-#include <iostream.h>
++#include <iostream>
+ 
+ #ifdef SELECT_NEEDS_PROTOTYPES
+ extern "C" {
+@@ -58,7 +58,7 @@
+ 
+ 
+ // Functions
+-main(int argc, char **argv)
++int main(int argc, char **argv)
+ {
+ #ifdef USE_RANDOM
+   srandom((int)time(NULL));
+--- a/physical.C
++++ b/physical.C
+@@ -29,13 +29,13 @@
+ 
+ 
+ // Include Files
+-#include <iostream.h>
++#include <iostream>
+ 
+ extern "C" {
+ #include <string.h>
+ }
+ 
+-#include <strstream.h>
++#include <strstream>
+ 
+ #include "utils.h"
+ #include "coord.h"
+--- a/ui.C
++++ b/ui.C
+@@ -41,8 +41,8 @@
+ #include <X11/cursorfont.h>
+ }
+ 
+-#include <iostream.h>
+-#include <strstream.h>
++#include <iostream>
++#include <strstream>
+ 
+ #include "coord.h"
+ #include "ui.h"
+@@ -360,7 +360,7 @@
+   ostrstream str;
+   str << val << ends;
+   ((WritePanel *)menus[0][menuHumansNum])->set_value(str.str());
+-  delete str.str();
++  delete [] str.str();
+ }
+ 
+ 
+@@ -392,7 +392,7 @@
+   ostrstream str;
+   str << val << ends;
+   ((WritePanel *)menus[0][menuEnemiesNum])->set_value(str.str());
+-  delete str.str();
++  delete [] str.str();
+ }
+ 
+ 
+@@ -439,7 +439,7 @@
+   ostrstream str;
+   str << quanta << ends;
+   ((WritePanel *)menus[0][menuQuanta])->set_value(str.str());
+-  delete str.str();
++  delete [] str.str();
+ }
+ 
+ 
+@@ -452,7 +452,7 @@
+ 
+   for (int n = 0; n < viewportsNum; n++)
+     humansPlaying[n]->set_message(msg_str);
+-  delete msg_str;
++  delete [] msg_str;
+ }
+ 
+ 
+@@ -465,7 +465,7 @@
+ 
+   for (int n = 0; n < viewportsNum; n++)
+     enemiesPlaying[n]->set_message(msg_str);
+-  delete msg_str;
++  delete [] msg_str;
+ }
+ 
+ 
+@@ -738,7 +738,7 @@
+ 	  if (msg = locator->message_deq())
+ 	    {
+ 	      set_message(msg);
+-	      delete msg;
++	      delete [] msg;
+ 	      messageTimer.set();
+ 	    }
+ 	}
+@@ -832,7 +832,7 @@
+ 	  << ">." << ends;
+       
+       ui->learnControls[dpyNum]->set_message(str.str());
+-      delete str.str();
++      delete [] str.str();
+       XMapWindow(ui->xvars.dpy[dpyNum],ui->xdata.learnControls[dpyNum]);
+     }
+   else
+@@ -1007,7 +1007,7 @@
+       << " key for <" << keysNames[ui->lControls[dpyNum].key] 
+ 	<< ">." << ends;
+   ui->learnControls[dpyNum]->set_message(str.str());
+-  delete str.str();
++  delete [] str.str();
+ 
+   ui->controls_redraw(dpyNum);
+ }
+@@ -1048,7 +1048,7 @@
+ 		       - fontSize.height) / 2 + 
+ 		      xvars.font[dpyNum]->max_bounds.ascent,
+ 		      str.str(),strlen(str.str()));
+-	  delete str.str();
++	  delete [] str.str();
+ 	}
+     }
+   else
+@@ -1852,12 +1852,12 @@
+ 	  ostrstream name;
+ 	  name << "Name:" << status->name << ends;
+ 	  statuses[viewportNum][statusName]->set_message(name.str());
+-	  delete name.str();
++	  delete [] name.str();
+ 
+ 	  ostrstream clas;
+ 	  clas << "Class:" << status->clas << ends;
+ 	  statuses[viewportNum][statusClas]->set_message(clas.str());
+-	  delete clas.str();
++	  delete [] clas.str();
+ 	  
+ 	  ostrstream health;
+ 	  health << "Health:";
+@@ -1866,12 +1866,12 @@
+ 	  else
+ 	    health << status->health << ends; 
+ 	  statuses[viewportNum][statusHealth]->set_message(health.str());
+-	  delete health.str();
++	  delete [] health.str();
+ 
+ 	  ostrstream mass;
+ 	  mass << "Mass:" << status->mass << ends;
+ 	  statuses[viewportNum][statusMass]->set_message(mass.str());
+-	  delete mass.str();
++	  delete [] mass.str();
+ 
+ 	  ostrstream weapon;
+ 	  weapon << "Weapon:" << status->weapon;
+@@ -1882,12 +1882,12 @@
+ 	    set_foreground(status->weaponReady ? 
+ 			   xvars.green[dpyNum] : xvars.red[dpyNum],False);
+ 	  statuses[viewportNum][statusWeapon]->set_message(weapon.str());
+-	  delete weapon.str();
++	  delete [] weapon.str();
+ 
+ 	  ostrstream item;
+ 	  item << "Item:" << status->item << ends;
+ 	  statuses[viewportNum][statusItem]->set_message(item.str());
+-	  delete item.str();
++	  delete [] item.str();
+ 
+ 	  ostrstream livesHKills;
+ 	  if (settings.style == UIsettings::EXTENDED)
+@@ -1898,7 +1898,7 @@
+ 	    livesHKills << "Extra lives:" << status->lives << ends;
+ 	  statuses[viewportNum][statusLivesHKills]
+ 	    ->set_message(livesHKills.str());
+-	  delete livesHKills.str();
++	  delete [] livesHKills.str();
+ 	  
+ 	  ostrstream killsMKills;
+ 	  if (settings.style == UIsettings::EXTENDED)
+@@ -1908,7 +1908,7 @@
+ 	      << (status->humanKills + status->enemyKills) << ends;
+ 	  statuses[viewportNum][statusKillsMKills]
+ 	    ->set_message(killsMKills.str());
+-	  delete killsMKills.str();
++	  delete [] killsMKills.str();
+ 	}
+     }
+ }
+@@ -2183,8 +2183,8 @@
+ 		  fontSize.width * (CONTROLS_COLS / 2 + 1),
+ 		  xvars.font[dpyNum]->max_bounds.ascent + (p++) * fontSize.height,
+ 		  str0.str(),strlen(str0.str()));
+-      delete str0.str();
+-      delete str1.str();
++      delete [] str0.str();
++      delete [] str1.str();
+     }
+   p++;
+ 
+@@ -2529,7 +2529,7 @@
+   else
+     tmp << prompt << value << ends;
+   set_message(tmp.str());
+-  delete tmp.str(); 
++  delete [] tmp.str(); 
+ }
+ 
+ 
+--- a/utils.C
++++ b/utils.C
+@@ -29,7 +29,7 @@
+ 
+ 
+ // Include Files
+-#include <iostream.h>
++#include <iostream>
+ #include "utils.h"
+ 
+ 
+--- a/utils.h
++++ b/utils.h
+@@ -33,6 +33,18 @@
+ 
+ 
+ // Include Files
++// Standard streams must precede the legacy min/max macros below.
++#include <iostream>
++#include <strstream>
++#include <iomanip>
++using std::cout;
++using std::cerr;
++using std::endl;
++using std::ends;
++using std::ostrstream;
++using std::strstream;
++using std::setprecision;
++
+ #ifndef MATH_H_IS_CC
+ extern "C"
+ {
+--- a/world.C
++++ b/world.C
+@@ -30,7 +30,7 @@
+ 
+ 
+ // Include Files.
+-#include <iostream.h>
++#include <iostream>
+ 
+ #include "utils.h"
+ #include "coord.h"
+--- /dev/null
++++ b/Makefile.modern
+@@ -0,0 +1,34 @@
++# Compatibility build for the unchanged XEvil 1.5 gameplay code.
++# The historical Makefile is retained alongside this file.
++CXX ?= c++
++BUILD_DIR ?= build/native
++CPPFLAGS += -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM
++CXXFLAGS ?= -O1 -g
++CXXFLAGS += -std=gnu++98
++LDLIBS += -lX11 -lm
++RUN_ENV ?=
++ifeq ($(shell uname -s),Darwin)
++X11_PREFIX ?= /opt/X11
++CPPFLAGS += -I$(X11_PREFIX)/include
++LDFLAGS += -L$(X11_PREFIX)/lib -Wl,-rpath,$(X11_PREFIX)/lib
++endif
++SOURCES = main.C actual.C intel.C locator.C world.C physical.C ui.C coord.C area.C utils.C game.C
++OBJECTS = $(SOURCES:%.C=$(BUILD_DIR)/%.o)
++HEADLESS_OBJECTS = $(filter-out $(BUILD_DIR)/main.o $(BUILD_DIR)/ui.o $(BUILD_DIR)/game.o,$(OBJECTS))
++.PHONY: all test clean
++all: $(BUILD_DIR)/xevil
++$(BUILD_DIR)/xevil: $(OBJECTS)
++	$(CXX) $(LDFLAGS) -o $@ $^ $(LDLIBS)
++$(BUILD_DIR)/%.o: %.C
++	@mkdir -p $(dir $@)
++	$(CXX) $(CPPFLAGS) $(CXXFLAGS) -MMD -MP -c $< -o $@
++$(BUILD_DIR)/headless.o: tests/headless.C
++	@mkdir -p $(dir $@)
++	$(CXX) $(CPPFLAGS) $(CXXFLAGS) -I. -MMD -MP -c $< -o $@
++$(BUILD_DIR)/headless: $(BUILD_DIR)/headless.o $(HEADLESS_OBJECTS)
++	$(CXX) $(LDFLAGS) -o $@ $^ $(LDLIBS)
++test: $(BUILD_DIR)/headless
++	$(RUN_ENV) ./$(BUILD_DIR)/headless
++clean:
++	rm -f $(OBJECTS) $(OBJECTS:.o=.d) $(BUILD_DIR)/headless.o $(BUILD_DIR)/headless.d $(BUILD_DIR)/headless $(BUILD_DIR)/xevil
++-include $(OBJECTS:.o=.d) $(BUILD_DIR)/headless.d
+--- /dev/null
++++ b/tests/headless.C
+@@ -0,0 +1,62 @@
++// Integration checks against the game classes; no X display or replacement logic.
++#include "actual.h"
++#include <cstring>
++
++int main() {
++  srandom(15061996);
++  World *world = new World(False);
++  world->reset();
++  Locator *locator = new Locator(world);
++  char name[] = "Archeology";
++  Human *human = new Human(world, locator, name, 3, 0);
++  locator->register_human(human);
++  Ninja *ninja = new Ninja(world, locator, world->empty_rect(Ninja::get_size_max()));
++  locator->add(ninja);
++  ninja->set_intel(human);
++  Doppel *doppel = new Doppel(world, locator, world->empty_rect(Doppel::get_size_max()));
++  MGun *gun = new MGun(world, locator, world->empty_rect(MGun::get_size_max()));
++  MedKit *kit = new MedKit(world, locator, world->empty_rect(MedKit::get_size_max()));
++  locator->add(doppel); locator->add(gun); locator->add(kit);
++  locator->clock(); // Commit pending objects.
++  ninja->collide(doppel); ninja->collide(gun); ninja->collide(kit);
++  assert(ninja->get_items_num() == 2);
++  assert(ninja->get_item_current() == doppel);
++  assert(ninja->get_weapons_num() == 1);
++  ninja->set_health_next(37);
++  locator->clock();
++  assert(ninja->get_health() == 37);
++  human->set_command(IT_ITEM_USE);
++  locator->clock(); // Human::clock -> Ninja::act -> User::_act -> Doppel::use.
++  Physical *clone = NULL;
++  PhysicalIter iter(*locator);
++  while (Physical *p = iter())
++    if (p != ninja && p->get_class_id() == A_Ninja) clone = p;
++  assert(clone);
++  assert(clone->get_health() == 100);
++  assert(clone->get_items_num() == 0 && clone->get_weapons_num() == 0);
++  assert(clone->get_dont_collide() == ninja);
++  Intel *slave = clone->get_intel();
++  assert(slave && !slave->is_human() && !slave->is_enemy());
++  assert(std::strcmp(slave->get_name(), "Slave") == 0);
++  assert(((Machine *)slave)->get_master_intel_id() == human->get_intel_id());
++  assert(locator->neutrals_alive() == 1);
++  Id cloneId = clone->get_id();
++  locator->clock();
++  assert(ninja->get_items_num() == 1); // Consumed Doppel removed from inventory.
++  cout << "PASS inventory -> Human command -> Doppel::use -> fresh Ninja + Neutral/master" << endl;
++  for (int turn = 0; turn < 250; ++turn) {
++    human->set_command(turn % 30 < 15 ? IT_UP_R : IT_UP_L);
++    world->clock(); locator->clock();
++    assert(locator->lookup(cloneId));
++  }
++  cout << "PASS 250 turns of Ninja movement, shared Machine AI, collision/update lifecycle" << endl;
++  clone->kill_self();
++  locator->clock();
++  assert(!slave->alive());
++  for (int turn = 0; turn < 150; ++turn) locator->clock();
++  assert(!locator->lookup(cloneId));
++  cout << "PASS clone death -> Intel::die -> corpse expiry -> Locator deletion" << endl;
++  locator->reset();
++  cout << "PASS Locator reset" << endl;
++  return 0;
++}

@@ -1,0 +1,4 @@
+2026-10-18 10:36:00.473 xevil-sdl3[81606:243424608] Failure on line 688 in function id scheduleApplicationNotification(LSNotificationCode, NSWorkspaceNotificationCenter *): noErr == _LSModifyNotification(notificationID, 1, &code, 0, NULL, NULL, NULL)
+2026-10-18 10:36:00.595 xevil-sdl3[81606:243424610] Connection Invalid error for service com.apple.hiservices-xpcservice.
+2026-10-18 10:36:00.595 xevil-sdl3[81606:243424608] Error received in message reply handler: Connection invalid
+XEvil SDL3: The video driver did not add any displays

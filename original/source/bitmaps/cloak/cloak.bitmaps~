@@ -1,0 +1,47 @@
+#include "../../utils.h"
+#include "../../physical.h"
+#include "cloak"
+#include "cloak_mask"
+
+
+Size Cloak::get_size_max() 
+{
+  return context.fallingContext.movingContext.sizes[CO_air];
+
+}
+
+ItemXdata Cloak::xdata;
+
+const ItemContext Cloak::context = 
+{ /** ItemContext **/
+  True, /* persists */
+  
+  { /** FallingContext **/
+    {/** MovingContext **/
+      "black",False,
+      "brown",True,
+      
+      /* animMax */
+      {0,0,0,0,1},
+      
+      /* sizes */
+      {{0,0},{0,0},{0,0},{0,0},{15,15},},
+      
+      /* offsets */
+      {{0,0},{0,0},{0,0},{0,0},{0,0},},
+      
+      /* pixmapBits */
+      {{0},{0},{0},{0},{(char *)cloak_bits},},
+      
+      /* maskBits */
+      {{0},{0},{0},{0},{(char *)cloak_mask_bits},},
+      
+      { /** PhysicalContext **/
+	10, /* health */
+	10, /* mass */
+	A_Cloak, /* classId */
+	"cloak", /* clas */
+      },
+    },
+  },
+};

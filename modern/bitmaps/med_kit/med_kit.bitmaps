@@ -1,0 +1,51 @@
+#include "../../utils.h"
+#include "../../physical.h"
+#include "med_kit"
+#include "med_kit_mask"
+
+
+Size MedKit::get_size_max() 
+{
+  return context.itemContext.fallingContext.movingContext.sizes[CO_air];
+
+}
+
+AutoUseXdata MedKit::xdata;
+
+const AutoUseContext MedKit::context = 
+{ /** AutoUseContext **/
+  False, /* humansOnly */
+  
+  { /** ItemContext **/
+    True, /* persists */
+      
+      { /** FallingContext **/
+	{/** MovingContext **/
+	  "red",True,
+	    "white",False,
+	    
+	    /* animMax */
+	    {0,0,0,0,1},
+	    
+	    /* sizes */
+	    {{0,0},{0,0},{0,0},{0,0},{7,7},},
+	    
+	    /* offsets */
+	    {{0,0},{0,0},{0,0},{0,0},{0,0},},
+	    
+	    /* pixmapBits */
+	    {{0},{0},{0},{0},{(char *)med_kit_bits},},
+	    
+	    /* maskBits */
+	    {{0},{0},{0},{0},{(char *)med_kit_mask_bits},},
+	    
+	    { /** PhysicalContext **/
+	      10, /* health */
+		10, /* mass */
+		A_MedKit, /* classId */
+		"med-kit", /* clas */
+	      },
+	  },
+	},
+    },
+};

@@ -1,0 +1,18 @@
+Begin3
+Title:          xevil
+Version:        1.5
+Entered-date:   17JUN96
+Description:    An action video game for X
+Keywords:       game, action, X
+Author:         hardts@mit.edu <Steve Hardt>
+Primary-site:   ftp.x.org /contrib/games/xevil1.5
+                  6677 xevil1.5.README
+                146077 xevil1.5.linux.gz
+                244466 xevil1.5.tar.gz
+Alternate-site: sunsite.unc.edu /pub/Linux/games/x11/video
+                  6677 xevil-1.5.README
+                146077 xevil-1.5.bin.gz
+                244466 xevil-1.5.src.tgz
+Platforms:      X11, C++ for compiling
+Copying-policy: GPL
+End

@@ -1,0 +1,9 @@
+_XSERVTransSocketCreateListener: failed to bind listener
+_XSERVTransSocketINETCreateListener: ...SocketCreateListener() failed
+_XSERVTransMakeAllCOTSServerListeners: failed to create listener for inet6
+_XSERVTransSocketCreateListener: failed to bind listener
+_XSERVTransSocketINETCreateListener: ...SocketCreateListener() failed
+_XSERVTransMakeAllCOTSServerListeners: failed to create listener for inet
+(EE) 
+Fatal server error:
+(EE) Cannot establish any listening sockets - Make sure an X server isn't already running(EE) 

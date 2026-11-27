@@ -1,0 +1,86 @@
+modern/actual.C:105:  pos.x = mid.x - EXPLOSION_VISIBLE_RADIUS;
+modern/actual.C:106:  pos.y = mid.y - EXPLOSION_VISIBLE_RADIUS;
+modern/actual.C:109:  size.width = size.height = 2 * EXPLOSION_VISIBLE_RADIUS;
+modern/actual.C:149:  XFillArc(xvars.dpy[dpyNum],buffer,xvars.gc[dpyNum],
+modern/actual.C:153:/*  XFillRectangle(xvars.dpy,buffer,xvars.gc,
+modern/actual.C:242:  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],xvars.red[dpyNum]);
+modern/actual.C:243:  XFillArc(xvars.dpy[dpyNum],buffer,xvars.gc[dpyNum],
+modern/actual.C:247:  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],xvars.black[dpyNum]);
+modern/actual.C:854:		      BOMB_EXPLOSION_RADIUS,BOMB_EXPLOSION_DAMAGE_MAX);
+modern/actual.C:1069:  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],xvars.red[dpyNum]);
+modern/actual.C:1070:  XFillArc(xvars.dpy[dpyNum],buffer,xvars.gc[dpyNum],
+modern/actual.C:1074:  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],xvars.black[dpyNum]);
+modern/actual.C:1347:		      GRENADE_EXPLOSION_RADIUS,GRENADE_EXPLOSION_DAMAGE_MAX);
+modern/intel.C:45:#define REFLEXES_TIME 4
+modern/intel.C:435:  Timer mTimer(REFLEXES_TIME);
+modern/physical.C:56:#define MOVING_EXTRA_VEL_MAX 9
+modern/physical.C:62:#define EXTRA_VEL_DAMP 1
+modern/physical.C:651:  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],pXdata->color[dpyNum]);
+modern/physical.C:652:  XDrawRectangle(xvars.dpy[dpyNum],buffer,xvars.gc[dpyNum],
+modern/physical.C:655:  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],xvars.black[dpyNum]);
+modern/physical.C:878:  extraVel.limit(MOVING_EXTRA_VEL_MAX);
+modern/physical.C:880:  extraVel.damp(EXTRA_VEL_DAMP);
+modern/physical.C:951:      XCopyArea(xvars.dpy[dpyNum],buffer,scratch,xvars.gc[dpyNum],
+modern/physical.C:955:      XCopyArea(xvars.dpy[dpyNum],buffer,scratch,xvars.gc[dpyNum],
+modern/physical.C:964:  XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],mask);
+modern/physical.C:965:  XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],
+modern/physical.C:970:    XCopyArea(xvars.dpy[dpyNum],scratch,
+modern/physical.C:976:    XCopyArea(xvars.dpy[dpyNum],pixmap,
+modern/physical.C:982:  XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],None);
+modern/physical.C:983:  XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],0,0);
+modern/physical.C:1017:	  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],
+modern/physical.C:1019:	  XPoint points[12];
+modern/physical.C:1060:	  XDrawPoints(xvars.dpy[dpyNum],buffer,xvars.gc[dpyNum],points,
+modern/physical.C:1061:		      12,CoordModeOrigin);
+modern/physical.C:1062:	  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],
+modern/physical.C:1084:  XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],mask);
+modern/physical.C:1085:  XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],offset.width,offset.height);
+modern/physical.C:1087:  XCopyArea(xvars.dpy[dpyNum],pixmap,
+modern/physical.C:1093:  XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],None);
+modern/physical.C:1094:  XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],0,0);
+modern/physical.C:1126:      XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],
+modern/physical.C:1128:      XPoint points[12];
+modern/physical.C:1169:      XDrawPoints(xvars.dpy[dpyNum],buffer,xvars.gc[dpyNum],points,
+modern/physical.C:1170:		  12,CoordModeOrigin);
+modern/physical.C:1171:      XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],xvars.black[dpyNum]);
+modern/physical.C:1312:	    XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:1329:	    XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:1842:	    XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:1850:	    XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:2112:	XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:2121:	XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:2595:	XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:2606:	XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:3808:	    XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:3815:	    XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/world.C:1079:	      XCopyArea(xvars.dpy[dpyNum],pix,
+modern/world.C:1088:	      XCopyArea(xvars.dpy[dpyNum],
+modern/world.C:1099:	XCopyArea(xvars.dpy[dpyNum],
+modern/world.C:1107:    XCopyArea(xvars.dpy[dpyNum],
+modern/world.C:1137:	  XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/world.C:1150:	    XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/world.C:1163:	    XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/world.C:1180:		    XCreatePixmap(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/world.C:1188:		XCopyArea(xvars.dpy[dpyNum],xdata.pixmaps[dpyNum][Wempty],
+modern/world.C:1194:		XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],tempMask);
+modern/world.C:1195:		XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],
+modern/world.C:1197:		XCopyArea(xvars.dpy[dpyNum],tempPixmap,
+modern/world.C:1203:		XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],None);
+modern/world.C:1204:		XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],0,0);
+modern/world.C:1206:	  XFreePixmap(xvars.dpy[dpyNum],tempPixmap);
+modern/world.C:1207:	  XFreePixmap(xvars.dpy[dpyNum],tempMask);
+modern/world.C:1213:	  XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/locator.C:42:#define EXTRA_DRAW_ROWS 1  // What are these for??
+modern/locator.C:43:#define EXTRA_DRAW_COLS 1
+modern/locator.C:791:	XCreatePixmap(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/locator.C:792:		      (OL_GRID_COL_MAX + 2 * EXTRA_DRAW_COLS) 
+modern/locator.C:794:		      (OL_GRID_ROW_MAX + 2 * EXTRA_DRAW_ROWS) 
+modern/locator.C:799:	XCreatePixmap(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/locator.C:965:  XCopyArea(xvars.dpy[dpyNum],xdata.buffer[dpyNum],window,xvars.gc[dpyNum],
+modern/utils.h:61:#include <X11/X.h>
+modern/utils.h:62:#include <X11/Xlib.h>
+modern/utils.h:122:     insensitive areas, fill style is FillSolid */
+modern/utils.h:123:  XFontStruct *font[DISPLAYS_MAX];
+modern/utils.h:175:  /* EFFECTS: Fills arry the first numElements of arry with the numbers in 
+modern/utils.C:39:  XColor actual,database;
+modern/utils.C:49:       XAllocNamedColor(dpy[dpyNum],cmap[dpyNum],(char *)name,&actual,&database)))

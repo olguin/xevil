@@ -1,0 +1,55 @@
+#include "../../utils.h"
+#include "../../physical.h"
+#include "t_shield"
+#include "t_shield_mask"
+
+
+Size TShield::get_size_max() 
+{
+  Size ret;
+  ret.width = 7;
+  ret.height = 7;
+  return ret;
+}
+
+ShieldXdata TShield::xdata;
+
+const ShieldContext TShield::context = 
+{ /** ShieldContext **/
+  { /** AutoUseContext **/
+    False, /* humansOnly */
+
+    { /** ItemContext **/
+      True, /* persists */
+	
+	{ /** FallingContext **/
+	  {/** MovingContext **/
+	    "black",False,
+	      "yellow",False,
+	      
+	      /* animMax */
+	      {0,0,0,0,1},
+	      
+	      /* sizes */
+	      {{0,0},{0,0},{0,0},{0,0},{7,7},},
+	      
+	      /* offsets */
+	      {{0,0},{0,0},{0,0},{0,0},{0,0},},
+	      
+	      /* pixmapBits */
+	      {{0},{0},{0},{0},{(char *)t_shield_bits},},
+	      
+	      /* maskBits */
+	      {{0},{0},{0},{0},{(char *)t_shield_mask_bits},},
+	      
+	      { /** PhysicalContext **/
+		10, /* health */
+		  10, /* mass */
+		  A_TShield, /* classId */
+		  "t-shield", /* clas */
+		},
+	    },
+	  },
+      },
+    },
+};

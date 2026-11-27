@@ -1,0 +1,6 @@
+[ 14%] Built target sdl_drawing
+[ 71%] Built target xevil15_core
+[ 78%] Building CXX object CMakeFiles/drawing-test.dir/tests/drawing.cpp.o
+[ 92%] Built target xevil-sdl3
+[100%] Linking CXX executable drawing-test
+[100%] Built target drawing-test

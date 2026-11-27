@@ -1,0 +1,1568 @@
+modern/physical.C:344:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  344 |           ostrstream str;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/physical.C:1703:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1703 |   ostrstream msg;
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:119:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  119 |   "If it moves it's a threat.  If it doesn't move it's a potential threat.",
+      |   ^
+modern/game.C:120:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  120 |     "Happy, happy.  Joy, joy.",
+      |     ^
+modern/game.C:121:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  121 |     "For the mother country!!!",
+      |     ^
+modern/game.C:122:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  122 |     "Hi ho.  Hi ho.  It's off to kill we go.",
+      |     ^
+modern/game.C:123:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  123 |     "Well, do you feel lucky, Punk?",
+      |     ^
+modern/game.C:124:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  124 |     "Wake up, time to die.",
+      |     ^
+modern/game.C:125:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  125 |     "Let's rock.",
+      |     ^
+modern/game.C:126:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  126 |     "I love the smell of napalm in the morning.",
+      |     ^
+modern/game.C:127:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  127 |     "How's it feel to be hunted?",
+      |     ^
+modern/game.C:128:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  128 |     "Go ahead, make my day.",
+      |     ^
+modern/game.C:129:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  129 |     "I'll be back.",
+      |     ^
+modern/game.C:130:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  130 |     "Won't you be my neighbor?",
+      |     ^
+modern/game.C:131:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  131 |     "3E.  We bring good things to death.",
+      |     ^
+modern/game.C:132:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  132 |     "We come in peace.  (Shoot to kill.  Shoot to kill.)",
+      |     ^
+modern/game.C:133:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  133 |     "Hey.  You can't do that.",
+      |     ^
+modern/game.C:134:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  134 |     "I'm here to chew bubble-gum and kick ass.  And I'm all out of bubble-gum.",
+      |     ^
+modern/game.C:135:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  135 |     "You're a useless asshole, Pogo-Man.",
+      |     ^
+modern/game.C:136:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  136 |     "Settle down, Beavis.",
+      |     ^
+modern/game.C:137:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  137 |     "Ho, ho, ho.  Now I have a machine gun.",
+      |     ^
+modern/game.C:138:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  138 |     "Aren't you dead yet?",
+      |     ^
+modern/game.C:139:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  139 |     "I don't give a fuck what you know.  I'm going to torture you anyway.",
+      |     ^
+modern/game.C:140:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  140 |     "I'm hungry.  Let's get a taco.",
+      |     ^
+modern/game.C:141:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  141 |     "I'm sorry, Dave.  I can't do that.",
+      |     ^
+modern/game.C:142:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  142 |     "Violence is the only true form of communication.",
+      |     ^
+modern/game.C:143:5modern/physical.C:2353:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  143 |     "Let the flam: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+es 2353 |       ostrstream msg;
+      |       ^
+ purify your.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+   soul!!271 | class _!",
+      |     ^
+LIBCPP_DEPRECATEDmodern/game.C:144:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  144 |     "Fuck me gently with a chainsaw.",
+      |     ^
+ _LIBCPP_EXPORTED_FROmodern/game.CM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: :145:note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  145 |     "He do      defesn't ine _LIBCPP_DEPREClATED __attribute__((__deprecated__))
+      |                                                 ^
+ook like a quivering ball of white-hot canine fury.",
+      |     ^
+modern/game.C:146:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  146 |     "Hackito ergo sum.",
+      |     ^
+modern/game.C:147:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  147 |     "I'm singing in the rain...",
+      |     ^
+modern/game.C:148:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  148 |     "Washin' the dog!!  Washin' the dog!!",
+      |     ^
+modern/game.C:149:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  149 |     "ooooh.  That's gotta hurt.",
+      |     ^
+modern/game.C:150:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  150 |     "Kids, don't try this at home.  We're trained professionals.",
+      |     ^
+modern/game.C:151:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  151 |     "Oh, you want some of this?!  Fuck you!",
+      |     ^
+modern/game.C:152:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]In file included from modern/actual.C:44:
+modern/bitmaps/n_protection/n_protection.bitmaps:11:
+3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   11 |   "s  152 |     "teelblue", /* colorName */
+      |   ^
+Well, he shoulda' armed himself!",
+      |     ^
+modern/game.C:153:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  153 |     "Fuck art.  Let's kill.",
+      |     ^
+modern/game.C:154:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  154 |     "If you can't eat it or fuck it, kill it.",
+      |     ^
+modern/game.C:155:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  155 |     "Skrotus lives in my fridge.",
+      |     ^
+modern/game.C:156:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  156 |     "I love you.  You love me. modern/physical.C:2402:7:  We're a happy family.",
+      |     ^
+modern/game.C:157:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  157 |     warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+"You always were an asshole, Gorman.",
+      |     ^
+ 2402 |    modern/game.C:158:5:    owarning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+strstream msg;
+      |   158 |          ^
+ "Change it dude.  This suc.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstreamks.",
+      |     ^
+:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | clasmodern/game.C:159:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]s _LIBCPP_DEPRECATED _LIB
+  159 |     "The game ofCPP_EXPORTED dea_FRth, doomOM_ABI, and (more or less) u ostrltimastream : public oste tream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+dest  698ruction.",
+ | #           |     ^
+modern/game.C:160:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  160 |     "I think I'll just define _LIBCPP_DEP Dieeeeeee.",
+      |     ^
+RECATED __amodern/game.C:ttribute_161:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  161 |     "You kn_((_ow he'll feel that one in the_deprec morning.",
+      |     ^
+modern/game.C:162:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  162 |     "I've had ated__))
+      |                                                 ^
+this ice-cream bar since I was a child.",
+      |     ^
+modern/game.C:163:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  163 |     "Shut up or I will kill you.  I will physically kill you.",
+      |     ^
+modern/game.C:164:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  164 |     "Better stop before someone gets hurt.",
+      |     ^
+modern/game.C:165:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  165 |     "What??",
+      |     ^
+modern/game.C:166:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  166 |     "Whoa!!",
+      |     ^
+modern/game.C:167:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  167 |     "Jesus will love you if you give me money.",
+      |     ^
+modern/game.C:168:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  168 |     "Evil.  It's not just modern/physical.C:2416:19: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 2416 |   if (killerIntel = locafor breakfast anytor->lookup(killermore.",
+      |     ^
+IntelId))
+modern/game.C:169:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  169 |     "XE      |       ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+vil.  The carpal tunnel gamemodern/physical.C:2416:19: note: place parentheses around the assignment to silence this warning
+." 2416 |   if (killerIntel = locat,
+      |     ^
+or->lookup(killmodern/game.C:170erI:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  170 |     "Violence.  It'nts elId))no
+      |                   ^                               
+      |       (                                           )
+t just the best policy.  It'modern/physical.C:2416:19: note: use '==' to turn this assignment into an equality comparisons t
+ 2416 |   if (killerIntel = locator->lhe only policy.",
+      |     ^
+ookupmodern/game.C:(kil171:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  171 |     "leGot ... to gerIntelId))
+t ... to ...       |                   ^
+my       |                   ==
+arm.",
+      |     ^
+modern/game.C:172:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  172 |     "Who's the lucky one?",
+      |     ^
+modern/game.C:173:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  173 |     "Don't blink.  It would really suck if you blinked.",
+      |     ^
+modern/game.C:174:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  174 |     "Here kitty, kitty, kitty.",
+      |     ^
+modern/game.C:175:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  175 |     "Stay on target...",
+      |     ^
+modern/game.C:176:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  176 |     "Do not taunt Happy-Fun-Ball.",
+      |     ^
+modern/game.C:177:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  177 |     "Bring out the gimp.                            Gimp's sleepin.\nWell, I guess you'll just have to go wake him up now, won't you.",
+      |     ^
+modern/game.C:178:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  178 |     "That's easy.",
+      |     ^
+modern/game.C:179:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  179 |     "It's just a rabbit.",
+      |     ^
+modern/game.C:180:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  180 |     "Ignorance is the number one cause of happiness.",
+      |     ^
+modern/game.C:181:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  181 |     "What the heck's going on?  I thought I was a normal guy.",
+      |     ^
+modern/game.C:182:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  182 |     "Oh, no.  It's K-k-k-ken c-c-c-coming to k-k-k-kill me.",
+      |     ^
+modern/game.C:183:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  183 |     "You bloated sack of protoplasm.",
+      |     ^
+modern/game.C:184:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  184 |     "The weak exist only to amuse the strong.",
+      |     ^
+modern/game.C:185:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  185 |     "We're not hitch-hiking anymore.  We're riding.",
+      |     ^
+modern/game.C:186:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  186 |     "No, sir.  I didn't like it.",
+      |     ^
+modern/game.C:187:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  187 |     "Are we there yet?",
+      |     ^
+modern/game.C:188:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  188 |     "Kurt Cobain spoke for my generation.",
+      |     ^
+modern/game.C:189:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  189 |     "We're on a mission from God.",
+      |     ^
+modern/game.C:190:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  190 |     "Oh, I'm a lumberjack and I'm ok...",
+      |     ^
+modern/game.C:191:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  191 |     "I'm sorry.  You must have mistaken me for the clown that gives a damn.",
+      |     ^
+modern/game.C:192:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  192 |     "Another visitor.  Stay awhile.  STAY FOREVER!!!!",
+      |     ^
+modern/game.C:193:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  193 |     "I laughed.  I cried.  It was better than Cats.\nI'd see it again and again.",
+      |     ^
+modern/game.C:194:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  194 |     "SPOON!!!",
+      |     ^
+modern/game.C:195:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  195 |     "Only life can kill you.",
+      |     ^
+modern/game.C:196:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  196 |     "That which does not kill us, hurts.",
+      |     ^
+modern/game.C:197:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  197 |     "Hey, baby.  Wanna wrestle.",
+      |     ^
+modern/game.C:198:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  198 |     "Fuck you and the horse you rode in on.",
+      |     ^
+modern/game.C:199:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  199 |     "Spin, spin, spin, spin, spin, spin, spin...",
+      |     ^
+modern/game.C:200:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  200 |     "Dope will get you through times of no money\nbetter than money will get you through times of no dope.",
+      |     ^
+modern/game.C:201:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  201 |     "What he said.",
+      |     ^
+modern/game.C:202:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  202 |     "Like, take off, eh.",
+      |     ^
+modern/game.C:203:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  203 |     "Lord God, Leroy, that was the toughest meanest hippie I ever saw.",
+      |     ^
+modern/game.C:204:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  204 |     "Happy thoughts.  Happy thoughts. Happy thoughts.",
+      |     ^
+modern/game.C:205:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  205 |     "M*cr*s*ft:  Who need quality when you have marketing.",
+      |     ^
+modern/game.C:206:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  206 |     "The proof is left as an exIn file included from modern/actual.C:45:
+modern/bitmaps/t_protection/t_protection.bitmaps:12:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   12 |   "yellow", /er* colorName ci*/
+      |   ^
+se.",
+      |     ^
+modern/game.C:207:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  207 |     "Ummm...  We have a problem.",
+      |     ^
+modern/game.C:208:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  208 |     "Come see the violence inherent in the system.\nHelp! Help! I'm being repressed.",
+      |     ^
+modern/game.C:209:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  209 |     "Hey, man, you a sniper?                                           Shut up.\nYou sure look like a sniper.                                      I said, shut up.",
+      |     ^
+modern/game.C:210:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  210 |     "Oh, I'm sorry.  Did that hurt?",
+      |     ^
+modern/game.C:211:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  211 |     "What me worry?",
+      |     ^
+modern/game.C:212:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  212 |     "Nobody expects the Spanish Inquisition!!!",
+      |     ^
+modern/game.C:213:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  213 |     "We are, we are, we are, we are, we are the engineers.\nWe can, we can, we can, we can demolish forty beers.",
+      |     ^
+modern/game.C:214:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  214 |     "When in doubt, shoot the lawyer.",
+      |     ^
+modern/game.C:215:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  215 |     "All that hate's gonna burn you up, boy.\nKeeps me warm.",
+      |     ^
+modern/game.C:216:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  216 |     "He lives in that piece of paper?\nNo, you idiot.  He lives in a regular house.",
+      |     ^
+modern/game.C:217:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  217 |     "I'll give you something to cry about.",
+      |     ^
+modern/game.C:218:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  218 |     "It's not a bug, it's a feature.",
+      |     ^
+modern/game.C:219:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  219 |     "Don't hate me because I'm beautiful.",
+      |     ^
+modern/game.C:220:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  220 |     "What a great game of cards this is.",
+      |     ^
+modern/game.C:221:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  221 |     "You're ugly and your mother dresses you funny.",
+      |     ^
+modern/game.C:222:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  222 |     "I can eat fifty eggs.",
+      |     ^
+modern/game.C:223:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  223 |     "What we have here is failure to communicate.",
+      |     ^
+modern/game.C:224:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  224 |     "Jesus loves me more than you.",
+      |     ^
+modern/game.C:225:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  225 |     "Are you threatening me!!!??",
+      |     ^
+modern/game.C:226:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  226 |     "I need TP for my bunghole.",
+      |     ^
+modern/game.C:227:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  227 |     "You're immune to both romance and mirth.  You must be a... a...\nThat's right.  I'm an engineer.",
+      |     ^
+modern/game.C:228:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  228 |     "Out Out!!  You demons of stupidity!!",
+      |     ^
+modern/game.C:229:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  229 |     "To infinity, and beyond!!!",
+      |     ^
+modern/game.C:230:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  230 |     "I love Bomb. It's nice.",
+      |     ^
+modern/game.C:231:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  231 |     "Marines!  We are leaving.",
+      |     ^
+modern/game.C:232:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  232 |     "Toad Sexing kicks ass.",
+      |     ^
+modern/game.C:233:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  233 |     "Let me try that again.",
+      |     ^
+modern/game.C:234:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  234 |     "I is a college graduate.",
+      |     ^
+modern/game.C:235:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  235 |     "FRIDAY!!! ... IN STEREO!!! ...",
+      |     ^
+modern/game.C:236:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  236 |     "I'll get you, my pretty.  And you're little dog, too!",
+      |     ^
+modern/physical.C:3025:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3025 |       if (ret = locator->lookupmodern/game.C:242:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  242 |   "Dr(weapons. Pain",[n]))
+      |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+      |   ^
+modern/game.C:243:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  243 |   "Steve",
+      |   ^
+modern/game.C:244:3modern/physical.C:3025:15: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+: note:   244 |   "place parentheses around the assignment to silence this warning
+hardts",
+      |   ^
+ 3025 |       ifmodern/game.C:245:3: (ret = locator->lookup(we warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  245 |   "James E. Tetazoo",
+      |   ^
+modern/game.C:246:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  246 |   "Arnolapons[n]))
+      |               ^                            
+      |           (                                )
+d",
+      |   ^
+modern/game.C:247:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  247 |   "Victor modern/physical.C:3025:15: note: use '==' to turn this assignment into an equality comparison
+ 3025 |       the Cleaner",
+      |   ^
+if (ret = locatmodern/game.C:248:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  248 |   "Hudor->lookup(weapons[n]))
+      |               ^
+      |               ==
+son",
+      |   ^
+modern/game.C:249:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  249 |   "Hicks",
+      |   ^
+modern/game.C:250:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  250 |   "Twinkie Boy",
+      |   ^
+modern/game.C:251:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  251 |   "Bob",
+      |   ^
+modern/game.C:252:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  252 |   "Ben Bitdiddle",
+      |   ^
+modern/game.C:253:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  253 |   "Beavis",
+      |   ^
+modern/game.C:254:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  254 |   "Butt-Head",
+      |   ^
+modern/game.C:255:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  255 |   "Fred",
+      |   ^
+modern/game.C:256:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  256 |   "Mulch-Man",
+      |   ^
+modern/game.C:257:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  257 |   "Mike",
+      |   ^
+modern/game.C:258:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  258 |   "Tim",
+      |   ^
+modern/physical.C:3043:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3043 |       if (ret = locator-modern/game.C:259:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]>loo
+ku  259 |   p(item"Peter"s,[n]))
+      
+      |   ^
+modern/game.C:260:3: |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  260 |   "Alan",
+      |   ^
+modern/game.C:261:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+modern/physical.C:3043:15:  261 |  note: place parentheses around the assignment to silence this warning
+ 3043 |       if (ret =  "N locator->lookup(ieal",
+      |   ^
+tems[n]))
+      |               ^                          
+      |           (                              )
+modern/game.C:262:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  262 |   "Tony",
+      |   ^
+modern/physical.C:3043:15: note: use '==' to turn this assignment into an equality comparisonmodern/game.C:
+ 3043 |    263:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  263 |   "Asshole",
+      |   ^
+modern/game.C:264:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  264 |   "Crazy Hairy",
+      |   ^
+modern/game.C:265:3   i: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  265 |   "Spaceman Spiff",
+      |   ^
+modern/game.C:266:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  266f (ret = locator->lookup(ite |   "Kitty-Wench",
+      |   ^
+msmodern/game.C:267:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  267 | [n]))
+      |               ^
+        "Juker",
+      |   ^
+modern/game.C:268:|               ==
+3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  268 |   "Shrieks",
+      |   ^
+modern/game.C:269:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  269 |   "Albert Lin",
+      |   ^
+modern/game.C:270:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  270 |   "Jim Gouldstone",
+      |   ^
+modern/game.C:271:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  271 |   "Steph",
+      |   ^
+modern/game.C:272:3modern/physical.C:3061:15:: warning:  warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3061 | conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  272 |         if (ret = l"Painiocator->lookupng"(weapons[weaponCurrent]))
+,
+      |   ^
+      |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+modern/game.C:273:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+modern/physical.C:3061:15  273 |   "Dim",
+: note: place parentheses around the assignment to silence this warning
+ 3061 |           |   ^
+  if (ret = locator->lookup(weapons[weaponCmodern/game.C:274:3: urrent]))
+      |               ^                                        
+      |           (                                            )
+warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  274 |   "The Mmodern/physical.C:3061:15: note: use '==' to turn this assignment into an equality comparison
+ 3061 |       if (ret = locator->loan",  
+      | ok  ^
+up(weapons[weamodern/game.C:275:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  275 |   "Twinkie Girl"po,
+      |   ^
+modern/game.C:276:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  276 |   "Mr. BunCuzzcut",rrent]))
+      |               ^
+      |               ==
+  
+      |   ^
+modern/game.C:277:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  277 |   "Sensei Steve",
+      |   ^
+modern/game.C:278:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  278 |   "Ren",
+      |   ^
+modern/game.C:279:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  279 |   "Stimpy",
+      |   ^
+modern/game.C:280:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  280 |   "Mr. Horse",
+      |   ^
+modern/game.C:281:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  281 |   "Dilbert",
+      |   ^
+modern/game.C:282:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  282 |   "Dogbert",
+      |   ^
+modern/game.C:283:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  283 |   "Gromit",
+      |   ^
+modern/game.C:284:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  284 |   "The Tick",
+      |   ^
+modern/game.C:285:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  285 |   "Fat Freddie",
+      |   ^
+modern/game.C:286:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  286 |   "Phineas",
+      |   ^
+modern/game.C:287:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+modern/physical.C:3094:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+   287 | 3094 |       if (ret = locator->lookup(i  "Freewheelin Franklin",
+      |   ^
+tmodern/game.C:288em:3s[itemCu: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]rrent]))
+      |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+modern/physical.C  288 |   "Doctor Who",
+      :3094:15|   ^
+: note: place parentheses around the assignment to silence this warningmodern/game.C:
+289:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 3094 |       i  289 |   "Celery-Hf (ret = locator->lookup(itemead-Ms[anitemC",urrent]))
+      |               ^                                    
+      |           (                                        )
+      |   ^
+modern/game.C:290:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  290 |   "Roo",
+      |   ^
+modern/game.C:291:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  291 |   
+"Shwang",
+      |   ^
+modern/game.C:292:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  292 |   "Lmodern/physical.C:3094eo",:15: note: use '==' to turn this assignment into an equality comparison
+ 3094 |    
+         if (ret = locator->l|   ^
+ookup(items[itemodern/game.C:293:3mCurrent]))
+      : warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  293 |   |               ^
+      |               ==
+"Smoothie",
+      |   ^
+modern/game.C:294:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  294 |   "Hawaii Chick",
+      |   ^
+modern/game.C:295:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  295 |   "Cowboy Steve",
+      |   ^
+modern/game.C:296:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  296 |   "Outlaw Jim",
+      |   ^
+modern/game.C:297:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  297 |   "Prick",
+      |   ^
+modern/game.C:298:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  298 |   "Smack",
+      |   ^
+modern/game.C:299:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  299 |   "Hello, Kitty",
+      |   ^
+modern/game.C:300:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  300 |   "Wedge",
+      |   ^
+modern/game.C:301:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  301 |   "Redshirt",
+      |   ^
+modern/game.C:302:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  302 |   "Mistress Leah",
+      |   ^
+modern/game.C:303:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  303 |   "e^x Man",
+      |   ^
+modern/game.C:304:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  304 |   "John Rusnak",
+      |   ^
+modern/game.C:305:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  305 |   "Mr. Bonk",
+      |   ^
+modern/physical.Cmodern/game.C:306:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  306 |   "Pixie:3152:10: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ of P 3152 |           if (p = loassca/Fator->lookup(weapoil",
+      |   ^
+modern/game.C:307:3ns[weaponCurrent]): warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  307 | )
+      |               ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  "Josh the 10-yr Old",
+      |   ^
+modern/physical.C:3152:10: note: place parentheses around the assignment to silence this warning
+ 3152 |           if (p = locator->lookup(weapons[weaponCurrent]))
+      |                 ^                                        
+      |               (                                          )
+modern/physical.C:3152:10: note: use '==' to turn this assignment into an equality comparison
+ 3152 |           if (p = locator->lookup(weapons[weaponCurrent]))
+      |                 ^
+      |                 ==
+modern/physical.C:3191:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3191 |           if (weapon = locator->lookup(weapons[weaponCurrent]))
+      |               ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+modern/physical.C:3191:15: note: place parentheses around the assignment to silence this warning
+ 3191 |           if (weapon = locator->lookup(weapons[weaponCurrent]))
+      |                      ^                                        
+      |               (                                               )
+modern/physical.C:3191:15: note: use '==' to turn this assignment into an equality comparison
+ 3191 |           if (weapon = locator->lookup(weapons[weaponCurrent]))
+      |                      ^
+      |                      ==
+modern/physical.C:3239:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3239 |           if (item = locator->lookup(items[itemCurrent]))
+      |               ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+modern/physical.C:3239:13: note: place parentheses around the assignment to silence this warning
+ 3239 |           if (item = locator->lookup(items[itemCurrent]))
+      |                    ^                                    
+      |               (                                         )
+modern/physical.C:3239:13: note: use '==' to turn this assignment into an equality comparison
+ 3239 |           if (item = locator->lookup(items[itemCurrent]))
+      |                    ^
+      |                    ==
+modern/physical.C:3268:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3268 |       if (p = locator->lookup(weapons[n]))
+      |           ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+modern/physical.C:3268:13: note: place parentheses around the assignment to silence this warning
+ 3268 |       if (p = locator->lookup(weapons[n]))
+      |             ^                            
+      |           (                              )
+modern/physical.C:3268:13: note: use '==' to turn this assignment into an equality comparison
+ 3268 |       if (p = locator->lookup(weapons[n]))
+      |             ^
+      |             ==
+modern/physical.C:3301:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3301 |       if (p = locator->lookup(items[n]))
+      |           ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+modern/physical.C:3301:13: note: place parentheses around the assignment to silence this warning
+ 3301 |       if (p = locator->lookup(items[n]))
+      |             ^                          
+      |           (                            )
+modern/physical.C:3301:13: note: use '==' to turn this assignment into an equality comparison
+ 3301 |       if (p = locator->lookup(items[n]))
+      |             ^
+      |             ==
+In file included from modern/actual.C:47:
+modern/bitmaps/shell/shell.bitmaps:24:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |     "black",False,
+      |     ^
+modern/physical.C:3462:18: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3462 |       if (weapon = locator->lookup(weapons[n]))
+      |           ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+modern/physical.C:3462:18: note: place parentheses around the assignment to silence this warning
+ 3462 |       if (weapon = locator->lookup(weapons[n]))
+      |                  ^                            
+      |           (                                   )
+modern/physical.C:3462:18: note: use '==' to turn this assignment into an equality comparison
+ 3462 |       if (weapon = locator->lookup(weapons[n]))
+      |                  ^
+      |                  ==
+modern/main.C:87:18: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+   87 |           if (eventsNum = XEventsQueued(game->get_dpy(dpyNum),QueuedAfterReading))
+      |               ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+modern/main.C:87:18: note: place parentheses around the assignment to silence this warning
+   87 |           if (eventsNum = XEventsQueued(game->get_dpy(dpyNum),QueuedAfterReading))
+      |                         ^                                                        
+      |               (                                                                  )
+modern/main.C:87:18: note: use '==' to turn this assignment into an equality comparison
+   87 |           if (eventsNum = XEventsQueued(game->get_dpy(dpyNum),QueuedAfterReading))
+      |                         ^
+      |                         ==
+modern/game.C:625:21: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  625 |     humanNames[n] = "";
+      |                     ^
+modern/game.C:788:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  788 |           ostrstream str;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:840:16: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  840 |   while (human = iter())
+      |          ~~~~~~^~~~~~~~
+modern/game.C:840:16: note: place parentheses around the assignment to silence this warning
+  840 |   while (human = iter())
+      |                ^       
+      |          (             )
+modern/game.C:840:16: note: use '==' to turn this assignment into an equality comparison
+  840 |   while (human = iter())
+      |                ^
+      |                ==
+modern/game.C:847:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  847 |       ostrstream msg;
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:906:8: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  906 |               ostrstream str;
+      |               ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:915:5: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  915 |                   ostrstream ostr;
+      |                   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:954:8: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  954 |               ostrstream levelStr;
+      |               ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:997:8: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  997 |               ostrstream levelStr;
+      |               ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:1015:5: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1015 |                   ostrstream msg;
+      |                   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from modern/actual.C:48:
+modern/bitmaps/swap_shell/swap_shell.bitmaps:27:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |     "black",False,
+      |     ^
+modern/ui.C:360:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  360 |   ostrstream str;
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:392:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  392 |   ostrstream str;
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:1320:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1320 |   ostrstream winners;
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:1342:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1342 |       ostrstream str;
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__)modern/ui.C:439)
+      :3|                                                 ^
+: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  439 |   ostrstream str;
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      definemodern/game.C:1352:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1352 |       ostrs _tream sLtr;
+      IBC|       ^
+PP_DEPRECATED __attribute__((__deprecated_.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | cla_)ss _LI)
+      BCPP_DEPRE|                                                 ^
+CATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:449:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  449 |   ostrstream msg;
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:1376:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1376 |   ostrstream lStr;       // For level box on the side of the Ui.
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: modern/ui.C:462:3:expanded from macro '_LIBCPP_DEPRECATED'
+ warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  698 |   462 |   ost#      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+rstream msg;
+      |   ^
+modern/game.C:.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 1377:'ostrstream' has been explicitly marked deprecated here
+3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  271 | class _LIBCPP_DEPRECAT 1377 |   ostrstreamED lTitleStr;  // For Ui title scree _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+n.
+      |   ^
+  698 | # .deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class     define  _LIBCPP_DEPRECATED _LIBCPP_LIBCPP_EXPOR_DEPRECATTED_FROM_ABI ostrstED __attream : public ostream {
+ribute__((      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: __expanded from macro '_LIBCPP_DEPRECATED'
+deprec  698 | #  ated__))
+      |                                                 ^
+    define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:1435:16: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 1435 |       while (p = pIter())
+      |              ~~^~~~~~~~~
+modern/game.C:1435:16: note: place parentheses around the assignment to silence this warning
+ 1435 |       while (p = pIter())
+      |                ^        
+      |              (          )
+modern/game.C:1435:16: note: use '==' to turn this assignment into an equality comparison
+ 1435 |       while (p = pIter())
+      |                ^
+      |                ==
+modern/ui.C:738:12: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  738 |           if (msg = locator->message_deq())
+      |               ~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+modern/ui.C:738:12: note: place parentheses around the assignment to silence this warning
+  738 |           if (msg = locator->message_deq())
+      |                   ^                       
+      |               (                           )
+modern/ui.C:738:12: note: use '==' to turn this assignment into an equality comparison
+  738 |           if (msg = locator->message_deq())
+      |                   ^
+      |                   ==
+modern/ui.C:814:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  814 |       ostrstream str;
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:1673:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1673 |       ostrstream msg;
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:973:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  973 |   ostrstream str;
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPPmodern/game.C:1709:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+_DEPREC 1709 |                 ATostrED __attribute__((__deprecated__))
+      |                                                 ^
+stream strm;
+      |                 ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:978:26: warning: 'XKeycodeToKeysym' is deprecated [-Wdeprecated-declarations]
+  978 |       << XKeysymToString(XKeycodeToKeysym(ui->xvars.dpy[dpyNum],
+      |                          ^
+.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include/X11/Xlib.h:1682:1: note: 'XKeycodeToKeysym' has been explicitly marked deprecated here
+ 1682 | _X_DEPRECATED
+      | ^
+.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include/X11/Xfuncproto.h:139:40: note: expanded from macro '_X_DEPRECATED'
+  139 | # define _X_DEPRECATED  __attribute__((deprecated))
+      |                                        ^
+modern/game.C:1730:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1730 |                 ostrstream strm;
+      |                 ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:1036:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1036 |           ostrstream str;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__(modern/game.C:(1758:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1758 |   ostrstream dashName[Locat__deprecated__o))
+      |                                                 ^
+r::HUMANS_MAX];
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+In file included from modern/actual.C:49:
+modern/bitmaps/lance/lance.bitmaps:25:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   25 |     "black",False,
+      |     ^
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:1391:27: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1391 |       char *window_name = "Controls";  // Will appear on window.
+      |                           ^
+modern/ui.C:1392:25: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1392 |       char *icon_name = "Controls";
+      |                         ^
+modern/ui.C:1404:31: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1404 |       class_hints.res_class = "XEvil";
+      |                               ^
+modern/ui.C:1435:27: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1435 |       char *window_name = "Set Controls";  // Will appear on window.
+      |                           ^
+modern/ui.C:1436:25: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1436 |       char *icon_name = "Set Controls";
+      |                         ^
+modern/ui.C:1448:31: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1448 |       class_hints.res_class = "XEvil";
+      |                               ^
+modern/game.C:1992:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+modern/ui.C:1479:23: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1479 |   char *window_name = "XE 1992 |   ostrvilst";ream dashDisplay[UI_VIEWPORTS_M  // Will appear on wiAXndow][2];
+      |   ^
+.
+      |                       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCmodern/ui.C:1480:21PP: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+_EXP 1480 |   char *icon_name = "XEvil";
+      |                     ^
+ORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: modern/ui.C:1492:27: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1492 |   classnote: expanded from macro '_LIBCPP_DEPRECATED'
+_  698 | hints.res_class = "XEvil";
+      #      de|                           ^
+fine _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:2060:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2060 |       ostrstream namePc;
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:2114:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2114 |       ostrstream str;
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:2122:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2122 |       ostrstream str;
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:2133:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2133 |   ostrstream msg;
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROmodern/ui.C:1852:4:M_ warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ABI 1852 |          ostrstream : public ostr  eam {
+      |       ^
+ostrstream name;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | .deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:class _LIBC49: note: expanded from macro '_LIBCPP_DEPRECATED'
+PP  698 | _DEPRECATED _LIBCPP_EXPO#      dRTED_FROMef_ABI ostrine str_LIBCPP_DEPREeam CATED __a: public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+ttr  698 | ibute__((__depr#      ecatdefine ed__))
+      |                                                 ^
+_LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:1857:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1857 |           ostrstream clas;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:1862:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1862 |           ostrstream health;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:1871:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1871 |           ostrstream mass;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:1876:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1876 |           ostrstream weapon;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from modern/actual.C:50:
+modern/bitmaps/laser/laser.bitmaps:23:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |     "green4",False,
+      |     ^
+modern/ui.C:1887:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1887 |           ostrstream item;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:1892:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1892 |           ostrstream livesHKills;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/ui.C:1903:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1903 |           ostrstream killsMKills;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+1 warning generated.
+modern/game.C:2279:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2279 |   ostrstream name;
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:2319:6: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2319 |             ostrstream name;
+      |             ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostrmodern/ui.C:2126:8: warning: 'XKeycodeToKeysym' is deprecated [-Wdeprecated-declarations]
+eam {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 |  2126 | #      define _LIBC              XKeycodeToKeysym(xvars.dpy[dpyNuPP_DEPRECATED __attribute__((__deprm],keycodeec,i);
+      | ated__))
+      |                                                 ^
+              ^
+.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include/X11/Xlib.h:1682:1: note: 'XKeycodeToKeysym' has been explicitly marked deprecated here
+ 1682 | _X_DEPRECATED
+      | ^
+.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include/X11/Xfuncproto.h:139:40: note: expanded from macro '_X_DEPRECATED'
+  139 | # define _X_DEPRECATED  __attribute__((deprecated))
+      |                                        ^
+modern/ui.C:2153:7: warning: 'strstream' is deprecated [-Wdeprecated-declarations]
+ 2153 |       strstream str0;
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:306:7: note: 'strstream' has been explicitly marked deprecated here
+  306 | class _LIBCPP_DEPRECATED _LIBCmodern/game.C:2337:43: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2337 |         EnePP_EXPORTED_FROM_ABI strstream : publmyP enemy = new Enemy(&world,&lic iostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+ocator  698 | ,"killer",#      d&ops,ITpsychefine _LIBCPP_DEPRECATED __otic);
+      |                                                  ^
+attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:2351:6: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2351 |             ostrstream name;
+      |             ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:2369:43: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2369 |         EnemyP enemy = new Enemy(&world,&locatomodern/ui.C:r,2166:"k7: warning: 'strstream' is deprecated [-Wdeprecated-declarations]
+iller",NU 2166 |   LL,0);
+      |                                                  ^
+    strstream str1;
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:306:7: note: 'strstream' has been explicitly marked deprecated here
+  306 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI strstream : public iostream {
+      |       ^
+modern/game.C:2387:.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+6: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2387 |           698 |     ostrstream name;
+      |             ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream#     :271:7: note: 'ostrstream' has been explicitly marked deprecated here
+ define _LIBCPP_DEPRECATED __attribute__((__d  271 | class _LeprecateIBCPP_DEPREd__))
+CATE      |                                                 ^
+D _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:2410:6: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2410 |             ostrstream name;
+      |             ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:2449:6: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2449 |             ostrstream name;
+      |             ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/game.C:2484:6: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2484 |             ostrstream name;
+      |             ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | cmodern/ui.C:2221:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+lass _LIBCPP_D 2221 |   "centeEPRECATED _LIBCPP_EXPr",
+ORTED_FROM_ABI ostrstream : public ostrea      |   ^
+m {
+      |       ^modern/ui.C:2222:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698: 2222 |   "right",
+      |   ^49: note: expanded from macro '_LIBCPP_DEPRECATED'
+
+  698 | modern/ui.C:2223:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2223 |  #  "     define _LIBdown_right",
+CPP_DEPRECATE      |   ^
+modern/ui.C:2224:D __attribute3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]__((__deprecated__
+ 2224 |   "down",
+      |   ^
+))
+      |                                                 ^
+modern/ui.C:2225:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2225 |   "down_left",
+      |   ^
+modern/ui.C:2226:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2226 |   "left",
+      |   ^
+modern/ui.C:2227:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2227 |   "up_left",
+      |   ^
+modern/ui.C:2228:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2228 |   "up",
+      |   ^
+modern/ui.C:2229:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2229 |   "up_right",
+      |   ^
+modern/ui.C:2230:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2230 |   "weapon_use",
+      |   ^
+modern/ui.C:2231:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2231 |   "weapon_change",
+      |   ^
+modern/ui.C:2232:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2232 |   "weapon_drop",
+      |   ^
+modern/ui.C:2233:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2233 |   "item_use",
+      |   ^
+modern/ui.C:2234:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2234 |   "item_change",
+      |   ^
+modern/ui.C:2235:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2235 |   "item_drop",
+      |   ^
+modern/ui.C:2526:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2526 |   ostrstream tmp;
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+In file included from modern/actual.C:51:
+modern/bitmaps/frog_shell/frog_shell.bitmaps:29:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   29 |     "black",False,
+      |     ^
+In file included from modern/actual.C:52:
+modern/bitmaps/fireball/fireball.bitmaps:26:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   26 |     "",False,
+      |     ^
+In file included from modern/actual.C:53:
+modern/bitmaps/missile/missile.bitmaps:59:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   59 |     "black",False,
+      |     ^
+In file included from modern/actual.C:54:
+modern/bitmaps/star/star.bitmaps:26:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   26 |     "black",False,
+      |     ^
+In file included from modern/actual.C:56:
+modern/bitmaps/trapdoor/trapdoor.bitmaps:24:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |   "black",True,
+      |   ^
+In file included from modern/actual.C:57:
+modern/bitmaps/home/home.bitmaps:21:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   21 |   "brown",False,
+      |   ^
+In file included from modern/actual.C:58:
+modern/bitmaps/grenade/grenade.bitmaps:31:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   31 |     "black",False,
+      |     ^
+In file included from modern/actual.C:59:
+modern/bitmaps/egg/egg.bitmaps:35:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   35 |     "green4",True,
+      |     ^
+In file included from modern/actual.C:60:
+modern/bitmaps/xit/xit.bitmaps:19:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   19 |       "black",False,
+      |       ^
+In file included from modern/actual.C:61:
+modern/bitmaps/flag/flag.bitmaps:19:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   19 |       "black",False,
+      |       ^
+In file included from modern/actual.C:63:
+modern/bitmaps/rock/rock.bitmaps:21:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   21 |       "black",False,
+      |       ^
+In file included from modern/actual.C:64:
+modern/bitmaps/weight/weight.bitmaps:23:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |       "black",False,
+      |       ^
+In file included from modern/actual.C:65:
+modern/bitmaps/altar_of_sin/altar_of_sin.bitmaps:24:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |       "black",False,
+      |       ^
+46 warnings generated.
+In file included from modern/actual.C:66:
+modern/bitmaps/doppel/doppel.bitmaps:23:2: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |         "purple",False,
+      |         ^
+In file included from modern/actual.C:67:
+modern/bitmaps/cloak/cloak.bitmaps:24:2: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |         "black",False,
+      |         ^
+In file included from modern/actual.C:68:
+modern/bitmaps/transmogifier/transmogifier.bitmaps:23:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |           "black",True,
+      |           ^
+In file included from modern/actual.C:69:
+modern/bitmaps/med_kit/med_kit.bitmaps:24:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |           "red",True,
+      |           ^
+15 warnings generated.
+In file included from modern/actual.C:70:
+modern/bitmaps/n_shield/n_shield.bitmaps:27:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |             "black",False,
+      |             ^
+In file included from modern/actual.C:71:
+modern/bitmaps/t_shield/t_shield.bitmaps:27:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |             "black",False,
+      |             ^
+217 warnings generated.
+In file included from modern/actual.C:72:
+modern/bitmaps/bomb/bomb.bitmaps:47:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   47 |   "white",
+      |   ^
+modern/bitmaps/bomb/bomb.bitmaps:72:2: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   72 |         "",False, 
+      |         ^
+In file included from modern/actual.C:74:
+modern/bitmaps/chainsaw/chainsaw.bitmaps:55:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   55 |   "gray70", /* unheldColorName */
+      |   ^
+modern/bitmaps/chainsaw/chainsaw.bitmaps:67:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   67 |           "black",False,
+      |           ^
+In file included from modern/actual.C:75:
+modern/bitmaps/pistol/pistol.bitmaps:26:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   26 |           "black",False,
+      |           ^
+In file included from modern/actual.C:76:
+modern/bitmaps/m_gun/m_gun.bitmaps:29:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   29 |           "black",False,
+      |           ^
+In file included from modern/actual.C:77:
+modern/bitmaps/lancer/lancer.bitmaps:29:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   29 |           "black",False,
+      |           ^
+In file included from modern/actual.C:78:
+modern/bitmaps/f_thrower/f_thrower.bitmaps:32:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   32 |           "black",False,
+      |           ^
+In file included from modern/actual.C:79:
+modern/bitmaps/launcher/launcher.bitmaps:30:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   30 |           "black",False,
+      |           ^
+In file included from modern/actual.C:80:
+modern/bitmaps/grenades/grenades.bitmaps:30:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   30 |           "gray60",False,
+      |           ^
+In file included from modern/actual.C:81:
+modern/bitmaps/shotgun/shotgun.bitmaps:31:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   31 |           "brown",False,
+      |           ^
+In file included from modern/actual.C:82:
+modern/bitmaps/stars/stars.bitmaps:27:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |           "black",False,
+      |           ^
+In file included from modern/actual.C:83:
+modern/bitmaps/swapper/swapper.bitmaps:33:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   33 |             "black",False,
+      |             ^
+In file included from modern/actual.C:84:
+modern/bitmaps/frog_gun/frog_gun.bitmaps:30:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   30 |             "black",False,
+      |             ^
+In file included from modern/actual.C:86:
+modern/bitmaps/enforcer/enforcer.bitmaps:57:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   57 |     "black",False,
+      |     ^
+In file included from modern/actual.C:87:
+modern/bitmaps/frog/frog.bitmaps:59:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   59 |     "black", False,
+      |     ^
+In file included from modern/actual.C:88:
+modern/bitmaps/hero/hero.bitmaps:101:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  101 |     "black",False,
+      |     ^
+modern/bitmaps/hero/hero.bitmaps:213:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  213 |   "tan", /* colorName */
+      |   ^
+In file included from modern/actual.C:89:
+modern/bitmaps/ninja/ninja.bitmaps:135:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  135 |     "black",False,
+      |     ^
+modern/bitmaps/ninja/ninja.bitmaps:252:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  252 |   "orange", /* colorName */
+      |   ^
+In file included from modern/actual.C:90:
+modern/bitmaps/alien/alien.bitmaps:72:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   72 |     "black",False,
+      |     ^
+In file included from modern/actual.C:91:
+modern/bitmaps/hugger/hugger.bitmaps:86:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   86 |     "black",False,
+      |     ^
+modern/bitmaps/hugger/hugger.bitmaps:222:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  222 |     "black",True,
+      |     ^
+In file included from modern/actual.C:92:
+modern/bitmaps/chopper_boy/chopper_boy.bitmaps:63:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   63 |     "Green4",False,
+      |     ^
+In file included from modern/actual.C:93:
+modern/bitmaps/lemming/lemming.bitmaps:64:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   64 |     "green4",False, 
+      |     ^
+In file included from modern/actual.C:94:
+modern/bitmaps/fire_demon/fire_demon.bitmaps:71:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   71 |     "red4",False,
+      |     ^
+In file included from modern/actual.C:95:
+modern/bitmaps/walker/walker.bitmaps:86:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   86 |     "black",False,
+      |     ^
+modern/actual.C:180:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  180 |   ostrstream msg;
+      |   ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/actual.C:399:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  399 |           ostrstream str;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/actual.C:451:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  451 |       ostrstream msg;
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/actual.C:507:31: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  507 |     new Neutral(world,locator,"Slave",&ops,
+      |                               ^
+modern/actual.C:795:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  795 |       ostrstream msg;
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/actual.C:821:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  821 |           ostrstream msg;
+      |           ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/actual.C:996:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  996 |       if (p = locator->lookup(frogGun))
+      |           ~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+modern/actual.C:996:13: note: place parentheses around the assignment to silence this warning
+  996 |       if (p = locator->lookup(frogGun))
+      |             ^                         
+      |           (                           )
+modern/actual.C:996:13: note: use '==' to turn this assignment into an equality comparison
+  996 |       if (p = locator->lookup(frogGun))
+      |             ^
+      |             ==
+modern/actual.C:1226:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1226 |       ostrstream str(lemmingStr,20);
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/strstream:271:7: note: 'ostrstream' has been explicitly marked deprecated here
+  271 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+.deps/zig-aarch64-macos-0.15.2/lib/libcxx/include/__config:698:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  698 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+modern/actual.C:1404:27: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1404 |                 intel = new Neutral(w,l,"Hugger",
+      |                                         ^
+modern/actual.C:1411:25: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1411 |                 intel = new Enemy(w,l,"Hugger",
+      |                                       ^
+modern/actual.C:1563:9: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 1563 |   if (p = locator->lookup(id))
+      |       ~~^~~~~~~~~~~~~~~~~~~~~
+modern/actual.C:1563:9: note: place parentheses around the assignment to silence this warning
+ 1563 |   if (p = locator->lookup(id))
+      |         ^                    
+      |       (                      )
+modern/actual.C:1563:9: note: use '==' to turn this assignment into an equality comparison
+ 1563 |   if (p = locator->lookup(id))
+      |         ^
+      |         ==
+63 warnings generated.

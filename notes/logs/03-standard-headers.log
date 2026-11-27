@@ -1,0 +1,764 @@
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o main.o -c main.C 
+main.C:87:18: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+   87 |           if (eventsNum = XEventsQueued(game->get_dpy(dpyNum),QueuedAfterReading))
+      |               ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+main.C:87:18: note: place parentheses around the assignment to silence this warning
+   87 |           if (eventsNum = XEventsQueued(game->get_dpy(dpyNum),QueuedAfterReading))
+      |                         ^                                                        
+      |               (                                                                  )
+main.C:87:18: note: use '==' to turn this assignment into an equality comparison
+   87 |           if (eventsNum = XEventsQueued(game->get_dpy(dpyNum),QueuedAfterReading))
+      |                         ^
+      |                         ==
+1 warning generated.
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o actual.o -c actual.C 
+In file included from actual.C:44:
+./bitmaps/n_protection/n_protection.bitmaps:11:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   11 |   "steelblue", /* colorName */
+      |   ^
+In file included from actual.C:45:
+./bitmaps/t_protection/t_protection.bitmaps:12:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   12 |   "yellow", /* colorName */
+      |   ^
+In file included from actual.C:47:
+./bitmaps/shell/shell.bitmaps:24:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |     "black",False,
+      |     ^
+In file included from actual.C:48:
+./bitmaps/swap_shell/swap_shell.bitmaps:27:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |     "black",False,
+      |     ^
+In file included from actual.C:49:
+./bitmaps/lance/lance.bitmaps:25:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   25 |     "black",False,
+      |     ^
+In file included from actual.C:50:
+./bitmaps/laser/laser.bitmaps:23:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |     "green4",False,
+      |     ^
+In file included from actual.C:51:
+./bitmaps/frog_shell/frog_shell.bitmaps:29:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   29 |     "black",False,
+      |     ^
+In file included from actual.C:52:
+./bitmaps/fireball/fireball.bitmaps:26:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   26 |     "",False,
+      |     ^
+In file included from actual.C:53:
+./bitmaps/missile/missile.bitmaps:59:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   59 |     "black",False,
+      |     ^
+In file included from actual.C:54:
+./bitmaps/star/star.bitmaps:26:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   26 |     "black",False,
+      |     ^
+In file included from actual.C:56:
+./bitmaps/trapdoor/trapdoor.bitmaps:24:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |   "black",True,
+      |   ^
+In file included from actual.C:57:
+./bitmaps/home/home.bitmaps:21:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   21 |   "brown",False,
+      |   ^
+In file included from actual.C:58:
+./bitmaps/grenade/grenade.bitmaps:31:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   31 |     "black",False,
+      |     ^
+In file included from actual.C:59:
+./bitmaps/egg/egg.bitmaps:35:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   35 |     "green4",True,
+      |     ^
+In file included from actual.C:60:
+./bitmaps/xit/xit.bitmaps:19:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   19 |       "black",False,
+      |       ^
+In file included from actual.C:61:
+./bitmaps/flag/flag.bitmaps:19:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   19 |       "black",False,
+      |       ^
+In file included from actual.C:63:
+./bitmaps/rock/rock.bitmaps:21:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   21 |       "black",False,
+      |       ^
+In file included from actual.C:64:
+./bitmaps/weight/weight.bitmaps:23:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |       "black",False,
+      |       ^
+In file included from actual.C:65:
+./bitmaps/altar_of_sin/altar_of_sin.bitmaps:24:7: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |       "black",False,
+      |       ^
+In file included from actual.C:66:
+./bitmaps/doppel/doppel.bitmaps:23:2: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |         "purple",False,
+      |         ^
+In file included from actual.C:67:
+./bitmaps/cloak/cloak.bitmaps:24:2: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |         "black",False,
+      |         ^
+In file included from actual.C:68:
+./bitmaps/transmogifier/transmogifier.bitmaps:23:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   23 |           "black",True,
+      |           ^
+In file included from actual.C:69:
+./bitmaps/med_kit/med_kit.bitmaps:24:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   24 |           "red",True,
+      |           ^
+In file included from actual.C:70:
+./bitmaps/n_shield/n_shield.bitmaps:27:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |             "black",False,
+      |             ^
+In file included from actual.C:71:
+./bitmaps/t_shield/t_shield.bitmaps:27:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |             "black",False,
+      |             ^
+In file included from actual.C:72:
+./bitmaps/bomb/bomb.bitmaps:47:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   47 |   "white",
+      |   ^
+./bitmaps/bomb/bomb.bitmaps:72:2: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   72 |         "",False, 
+      |         ^
+In file included from actual.C:74:
+./bitmaps/chainsaw/chainsaw.bitmaps:55:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   55 |   "gray70", /* unheldColorName */
+      |   ^
+./bitmaps/chainsaw/chainsaw.bitmaps:67:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   67 |           "black",False,
+      |           ^
+In file included from actual.C:75:
+./bitmaps/pistol/pistol.bitmaps:26:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   26 |           "black",False,
+      |           ^
+In file included from actual.C:76:
+./bitmaps/m_gun/m_gun.bitmaps:29:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   29 |           "black",False,
+      |           ^
+In file included from actual.C:77:
+./bitmaps/lancer/lancer.bitmaps:29:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   29 |           "black",False,
+      |           ^
+In file included from actual.C:78:
+./bitmaps/f_thrower/f_thrower.bitmaps:32:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   32 |           "black",False,
+      |           ^
+In file included from actual.C:79:
+./bitmaps/launcher/launcher.bitmaps:30:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   30 |           "black",False,
+      |           ^
+In file included from actual.C:80:
+./bitmaps/grenades/grenades.bitmaps:30:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   30 |           "gray60",False,
+      |           ^
+In file included from actual.C:81:
+./bitmaps/shotgun/shotgun.bitmaps:31:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   31 |           "brown",False,
+      |           ^
+In file included from actual.C:82:
+./bitmaps/stars/stars.bitmaps:27:4: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   27 |           "black",False,
+      |           ^
+In file included from actual.C:83:
+./bitmaps/swapper/swapper.bitmaps:33:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   33 |             "black",False,
+      |             ^
+In file included from actual.C:84:
+./bitmaps/frog_gun/frog_gun.bitmaps:30:6: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   30 |             "black",False,
+      |             ^
+In file included from actual.C:86:
+./bitmaps/enforcer/enforcer.bitmaps:57:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   57 |     "black",False,
+      |     ^
+In file included from actual.C:87:
+./bitmaps/frog/frog.bitmaps:59:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   59 |     "black", False,
+      |     ^
+In file included from actual.C:88:
+./bitmaps/hero/hero.bitmaps:101:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  101 |     "black",False,
+      |     ^
+./bitmaps/hero/hero.bitmaps:213:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  213 |   "tan", /* colorName */
+      |   ^
+In file included from actual.C:89:
+./bitmaps/ninja/ninja.bitmaps:135:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  135 |     "black",False,
+      |     ^
+./bitmaps/ninja/ninja.bitmaps:252:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  252 |   "orange", /* colorName */
+      |   ^
+In file included from actual.C:90:
+./bitmaps/alien/alien.bitmaps:72:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   72 |     "black",False,
+      |     ^
+In file included from actual.C:91:
+./bitmaps/hugger/hugger.bitmaps:86:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   86 |     "black",False,
+      |     ^
+./bitmaps/hugger/hugger.bitmaps:222:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  222 |     "black",True,
+      |     ^
+In file included from actual.C:92:
+./bitmaps/chopper_boy/chopper_boy.bitmaps:63:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   63 |     "Green4",False,
+      |     ^
+In file included from actual.C:93:
+./bitmaps/lemming/lemming.bitmaps:64:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   64 |     "green4",False, 
+      |     ^
+In file included from actual.C:94:
+./bitmaps/fire_demon/fire_demon.bitmaps:71:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   71 |     "red4",False,
+      |     ^
+In file included from actual.C:95:
+./bitmaps/walker/walker.bitmaps:86:5: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+   86 |     "black",False,
+      |     ^
+actual.C:180:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  180 |   ostrstream msg;
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+actual.C:399:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  399 |           ostrstream str;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+actual.C:451:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  451 |       ostrstream msg;
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+actual.C:507:31: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+  507 |     new Neutral(world,locator,"Slave",&ops,
+      |                               ^
+actual.C:795:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  795 |       ostrstream msg;
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+actual.C:821:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  821 |           ostrstream msg;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+actual.C:996:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  996 |       if (p = locator->lookup(frogGun))
+      |           ~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+actual.C:996:13: note: place parentheses around the assignment to silence this warning
+  996 |       if (p = locator->lookup(frogGun))
+      |             ^                         
+      |           (                           )
+actual.C:996:13: note: use '==' to turn this assignment into an equality comparison
+  996 |       if (p = locator->lookup(frogGun))
+      |             ^
+      |             ==
+actual.C:1226:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1226 |       ostrstream str(lemmingStr,20);
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+actual.C:1404:27: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1404 |                 intel = new Neutral(w,l,"Hugger",
+      |                                         ^
+actual.C:1411:25: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1411 |                 intel = new Enemy(w,l,"Hugger",
+      |                                       ^
+actual.C:1563:9: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 1563 |   if (p = locator->lookup(id))
+      |       ~~^~~~~~~~~~~~~~~~~~~~~
+actual.C:1563:9: note: place parentheses around the assignment to silence this warning
+ 1563 |   if (p = locator->lookup(id))
+      |         ^                    
+      |       (                      )
+actual.C:1563:9: note: use '==' to turn this assignment into an equality comparison
+ 1563 |   if (p = locator->lookup(id))
+      |         ^
+      |         ==
+63 warnings generated.
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o intel.o -c intel.C
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o locator.o -c locator.C
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o world.o -c world.C 
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o physical.o -c physical.C 
+physical.C:344:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  344 |           ostrstream str;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+physical.C:1703:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1703 |   ostrstream msg;
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+physical.C:2353:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2353 |       ostrstream msg;
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+physical.C:2402:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2402 |       ostrstream msg;
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+physical.C:2416:19: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 2416 |   if (killerIntel = locator->lookup(killerIntelId))
+      |       ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+physical.C:2416:19: note: place parentheses around the assignment to silence this warning
+ 2416 |   if (killerIntel = locator->lookup(killerIntelId))
+      |                   ^                               
+      |       (                                           )
+physical.C:2416:19: note: use '==' to turn this assignment into an equality comparison
+ 2416 |   if (killerIntel = locator->lookup(killerIntelId))
+      |                   ^
+      |                   ==
+physical.C:3025:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3025 |       if (ret = locator->lookup(weapons[n]))
+      |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+physical.C:3025:15: note: place parentheses around the assignment to silence this warning
+ 3025 |       if (ret = locator->lookup(weapons[n]))
+      |               ^                            
+      |           (                                )
+physical.C:3025:15: note: use '==' to turn this assignment into an equality comparison
+ 3025 |       if (ret = locator->lookup(weapons[n]))
+      |               ^
+      |               ==
+physical.C:3043:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3043 |       if (ret = locator->lookup(items[n]))
+      |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+physical.C:3043:15: note: place parentheses around the assignment to silence this warning
+ 3043 |       if (ret = locator->lookup(items[n]))
+      |               ^                          
+      |           (                              )
+physical.C:3043:15: note: use '==' to turn this assignment into an equality comparison
+ 3043 |       if (ret = locator->lookup(items[n]))
+      |               ^
+      |               ==
+physical.C:3061:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3061 |       if (ret = locator->lookup(weapons[weaponCurrent]))
+      |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+physical.C:3061:15: note: place parentheses around the assignment to silence this warning
+ 3061 |       if (ret = locator->lookup(weapons[weaponCurrent]))
+      |               ^                                        
+      |           (                                            )
+physical.C:3061:15: note: use '==' to turn this assignment into an equality comparison
+ 3061 |       if (ret = locator->lookup(weapons[weaponCurrent]))
+      |               ^
+      |               ==
+physical.C:3094:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3094 |       if (ret = locator->lookup(items[itemCurrent]))
+      |           ~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+physical.C:3094:15: note: place parentheses around the assignment to silence this warning
+ 3094 |       if (ret = locator->lookup(items[itemCurrent]))
+      |               ^                                    
+      |           (                                        )
+physical.C:3094:15: note: use '==' to turn this assignment into an equality comparison
+ 3094 |       if (ret = locator->lookup(items[itemCurrent]))
+      |               ^
+      |               ==
+physical.C:3152:10: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3152 |           if (p = locator->lookup(weapons[weaponCurrent]))
+      |               ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+physical.C:3152:10: note: place parentheses around the assignment to silence this warning
+ 3152 |           if (p = locator->lookup(weapons[weaponCurrent]))
+      |                 ^                                        
+      |               (                                          )
+physical.C:3152:10: note: use '==' to turn this assignment into an equality comparison
+ 3152 |           if (p = locator->lookup(weapons[weaponCurrent]))
+      |                 ^
+      |                 ==
+physical.C:3191:15: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3191 |           if (weapon = locator->lookup(weapons[weaponCurrent]))
+      |               ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+physical.C:3191:15: note: place parentheses around the assignment to silence this warning
+ 3191 |           if (weapon = locator->lookup(weapons[weaponCurrent]))
+      |                      ^                                        
+      |               (                                               )
+physical.C:3191:15: note: use '==' to turn this assignment into an equality comparison
+ 3191 |           if (weapon = locator->lookup(weapons[weaponCurrent]))
+      |                      ^
+      |                      ==
+physical.C:3239:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3239 |           if (item = locator->lookup(items[itemCurrent]))
+      |               ~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+physical.C:3239:13: note: place parentheses around the assignment to silence this warning
+ 3239 |           if (item = locator->lookup(items[itemCurrent]))
+      |                    ^                                    
+      |               (                                         )
+physical.C:3239:13: note: use '==' to turn this assignment into an equality comparison
+ 3239 |           if (item = locator->lookup(items[itemCurrent]))
+      |                    ^
+      |                    ==
+physical.C:3268:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3268 |       if (p = locator->lookup(weapons[n]))
+      |           ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+physical.C:3268:13: note: place parentheses around the assignment to silence this warning
+ 3268 |       if (p = locator->lookup(weapons[n]))
+      |             ^                            
+      |           (                              )
+physical.C:3268:13: note: use '==' to turn this assignment into an equality comparison
+ 3268 |       if (p = locator->lookup(weapons[n]))
+      |             ^
+      |             ==
+physical.C:3301:13: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3301 |       if (p = locator->lookup(items[n]))
+      |           ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+physical.C:3301:13: note: place parentheses around the assignment to silence this warning
+ 3301 |       if (p = locator->lookup(items[n]))
+      |             ^                          
+      |           (                            )
+physical.C:3301:13: note: use '==' to turn this assignment into an equality comparison
+ 3301 |       if (p = locator->lookup(items[n]))
+      |             ^
+      |             ==
+physical.C:3462:18: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+ 3462 |       if (weapon = locator->lookup(weapons[n]))
+      |           ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+physical.C:3462:18: note: place parentheses around the assignment to silence this warning
+ 3462 |       if (weapon = locator->lookup(weapons[n]))
+      |                  ^                            
+      |           (                                   )
+physical.C:3462:18: note: use '==' to turn this assignment into an equality comparison
+ 3462 |       if (weapon = locator->lookup(weapons[n]))
+      |                  ^
+      |                  ==
+15 warnings generated.
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o ui.o -c ui.C 
+ui.C:360:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  360 |   ostrstream str;
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:392:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  392 |   ostrstream str;
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:439:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  439 |   ostrstream str;
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:449:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  449 |   ostrstream msg;
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:462:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  462 |   ostrstream msg;
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:738:12: warning: using the result of an assignment as a condition without parentheses [-Wparentheses]
+  738 |           if (msg = locator->message_deq())
+      |               ~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+ui.C:738:12: note: place parentheses around the assignment to silence this warning
+  738 |           if (msg = locator->message_deq())
+      |                   ^                       
+      |               (                           )
+ui.C:738:12: note: use '==' to turn this assignment into an equality comparison
+  738 |           if (msg = locator->message_deq())
+      |                   ^
+      |                   ==
+ui.C:814:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  814 |       ostrstream str;
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:973:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+  973 |   ostrstream str;
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:978:26: warning: 'XKeycodeToKeysym' is deprecated [-Wdeprecated-declarations]
+  978 |       << XKeysymToString(XKeycodeToKeysym(ui->xvars.dpy[dpyNum],
+      |                          ^
+../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include/X11/Xlib.h:1682:1: note: 'XKeycodeToKeysym' has been explicitly marked deprecated here
+ 1682 | _X_DEPRECATED
+      | ^
+../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include/X11/Xfuncproto.h:139:40: note: expanded from macro '_X_DEPRECATED'
+  139 | # define _X_DEPRECATED  __attribute__((deprecated))
+      |                                        ^
+ui.C:1036:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1036 |           ostrstream str;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:1391:27: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1391 |       char *window_name = "Controls";  // Will appear on window.
+      |                           ^
+ui.C:1392:25: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1392 |       char *icon_name = "Controls";
+      |                         ^
+ui.C:1404:31: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1404 |       class_hints.res_class = "XEvil";
+      |                               ^
+ui.C:1435:27: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1435 |       char *window_name = "Set Controls";  // Will appear on window.
+      |                           ^
+ui.C:1436:25: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1436 |       char *icon_name = "Set Controls";
+      |                         ^
+ui.C:1448:31: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1448 |       class_hints.res_class = "XEvil";
+      |                               ^
+ui.C:1479:23: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1479 |   char *window_name = "XEvil";  // Will appear on window.
+      |                       ^
+ui.C:1480:21: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1480 |   char *icon_name = "XEvil";
+      |                     ^
+ui.C:1492:27: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 1492 |   class_hints.res_class = "XEvil";
+      |                           ^
+ui.C:1852:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1852 |           ostrstream name;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:1857:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1857 |           ostrstream clas;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:1862:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1862 |           ostrstream health;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:1871:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1871 |           ostrstream mass;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:1876:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1876 |           ostrstream weapon;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:1887:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1887 |           ostrstream item;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:1892:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1892 |           ostrstream livesHKills;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:1903:4: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 1903 |           ostrstream killsMKills;
+      |           ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:2126:8: warning: 'XKeycodeToKeysym' is deprecated [-Wdeprecated-declarations]
+ 2126 |               XKeycodeToKeysym(xvars.dpy[dpyNum],keycode,i);
+      |               ^
+../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include/X11/Xlib.h:1682:1: note: 'XKeycodeToKeysym' has been explicitly marked deprecated here
+ 1682 | _X_DEPRECATED
+      | ^
+../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include/X11/Xfuncproto.h:139:40: note: expanded from macro '_X_DEPRECATED'
+  139 | # define _X_DEPRECATED  __attribute__((deprecated))
+      |                                        ^
+ui.C:2153:7: error: unknown type name 'strstream'; did you mean 'ostrstream'?
+ 2153 |       strstream str0;
+      |       ^~~~~~~~~
+      |       ostrstream
+./utils.h:43:12: note: 'ostrstream' declared here
+   43 | using std::ostrstream;
+      |            ^
+ui.C:2153:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2153 |       strstream str0;
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:2166:7: error: unknown type name 'strstream'; did you mean 'ostrstream'?
+ 2166 |       strstream str1;
+      |       ^~~~~~~~~
+      |       ostrstream
+./utils.h:43:12: note: 'ostrstream' declared here
+   43 | using std::ostrstream;
+      |            ^
+ui.C:2166:7: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2166 |       strstream str1;
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+ui.C:2221:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2221 |   "center",
+      |   ^
+ui.C:2222:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2222 |   "right",
+      |   ^
+ui.C:2223:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2223 |   "down_right",
+      |   ^
+ui.C:2224:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2224 |   "down",
+      |   ^
+ui.C:2225:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2225 |   "down_left",
+      |   ^
+ui.C:2226:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2226 |   "left",
+      |   ^
+ui.C:2227:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2227 |   "up_left",
+      |   ^
+ui.C:2228:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2228 |   "up",
+      |   ^
+ui.C:2229:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2229 |   "up_right",
+      |   ^
+ui.C:2230:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2230 |   "weapon_use",
+      |   ^
+ui.C:2231:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2231 |   "weapon_change",
+      |   ^
+ui.C:2232:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2232 |   "weapon_drop",
+      |   ^
+ui.C:2233:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2233 |   "item_use",
+      |   ^
+ui.C:2234:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2234 |   "item_change",
+      |   ^
+ui.C:2235:3: warning: conversion from string literal to 'char *' is deprecated [-Wc++11-compat-deprecated-writable-strings]
+ 2235 |   "item_drop",
+      |   ^
+ui.C:2526:3: warning: 'ostrstream' is deprecated [-Wdeprecated-declarations]
+ 2526 |   ostrstream tmp;
+      |   ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/strstream:274:7: note: 'ostrstream' has been explicitly marked deprecated here
+  274 | class _LIBCPP_DEPRECATED _LIBCPP_EXPORTED_FROM_ABI ostrstream : public ostream {
+      |       ^
+/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+46 warnings and 2 errors generated.
+make: *** [ui.o] Error 1
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o coord.o -c coord.C 
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o area.o -c area.C 
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o utils.o -c utils.C 
+clang++ -O  -std=gnu++98 -DNO_PRAGMAS -DMATH_H_IS_CC -DUSE_RANDOM -I../.deps/xquartz/XQuartzComponent.pkg/Payload/opt/X11/include -o game.o -c game.C 
+game.C:38:10: fatal error: 'iomanip.h' file not found
+   38 | #include <iomanip.h>
+      |          ^~~~~~~~~~~
+1 error generated.
+make: *** [game.o] Error 1
+make: Target `xevil' not remade because of errors.

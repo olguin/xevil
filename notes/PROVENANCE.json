@@ -1,0 +1,30 @@
+{
+  "retrieved": "2026-10-16",
+  "primary": {
+    "url": "https://www.ibiblio.org/pub/historic-linux/ftp-archives/sunsite.unc.edu/Sep-29-1996/games/x11/video/xevil-1.5.src.tgz",
+    "filename": "xevil-1.5.src.tgz",
+    "bytes": 244466,
+    "sha256": "1d217acd9ce33c458208172b06a2231afb5e5d7e5e9d4c9c65ac5ab608176b12"
+  },
+  "xorg_comparison": {
+    "url": "https://ftp.gwdg.de/pub/x11/x.org/contrib/games/xevil1.5/xevil1.5.tar.Z",
+    "filename": "xevil1.5.tar.Z",
+    "bytes": 453590,
+    "sha256": "c834c3ea22f279c3b61990aa38dcab58bfa2d02de985695093466366fd1ce708"
+  },
+  "sunsite_current_comparison": {
+    "url": "https://www.ibiblio.org/pub/Linux/games/arcade/xevil-1.5.src.tgz",
+    "sha256": "1d217acd9ce33c458208172b06a2231afb5e5d7e5e9d4c9c65ac5ab608176b12"
+  },
+  "regular_files_compared": 886,
+  "all_extracted_files_identical": true,
+  "decompressed_tar_identical": true,
+  "primary_decompressed_tar_sha256": "aa23e61c2c15eae1ad70853f8a080287d49666d3ee80a4a4728804b4d301645e",
+  "xorg_decompressed_tar_sha256": "aa23e61c2c15eae1ad70853f8a080287d49666d3ee80a4a4728804b4d301645e",
+  "author": "Steve Hardt",
+  "version": "1.5",
+  "readme_date": "1996-06-01",
+  "source_mtime_date": "1996-06-03",
+  "lsm_entered_date": "1996-06-17",
+  "lsm_url": "https://www.ibiblio.org/pub/historic-linux/ftp-archives/sunsite.unc.edu/Sep-29-1996/games/x11/video/xevil-1.5.lsm"
+}

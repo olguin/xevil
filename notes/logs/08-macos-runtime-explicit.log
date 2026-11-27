@@ -1,0 +1,2 @@
+Could not open X display 127.0.0.1:99
+Make sure you have used xhost on 127.0.0.1:99 to allow this machine to connect to it.

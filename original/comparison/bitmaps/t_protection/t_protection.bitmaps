@@ -1,0 +1,19 @@
+#include "../../utils.h"
+#include "../../coord.h"
+#include "../../physical.h"
+
+//#define T_PROTECTION_TIME 300
+#define T_PROTECTION_TIME 190
+
+ProtectionXdata TProtection::xdata;
+
+const ProtectionContext TProtection::context = 
+{ /** ProtectionContext **/
+  "yellow", /* colorName */
+  { /** PhysicalContext **/
+    0, /* health */
+    0, /* mass */
+    A_TProtection, /* classId */
+    "t-protection", /* clas */
+  },
+};

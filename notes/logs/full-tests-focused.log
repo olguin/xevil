@@ -1,0 +1,35 @@
+Test project /Users/juanpablo/jp/projects/xevil/ports/sdl3/build
+      Start  4: original-game-ui
+ 1/15 Test  #4: original-game-ui .................   Passed    0.64 sec
+      Start  5: full-menus
+ 2/15 Test  #5: full-menus .......................   Passed    0.02 sec
+      Start  6: full-lives
+ 3/15 Test  #6: full-lives .......................   Passed    0.06 sec
+      Start  7: full-modes
+ 4/15 Test  #7: full-modes .......................   Passed    0.04 sec
+      Start  8: full-transition
+ 5/15 Test  #8: full-transition ..................   Passed    0.05 sec
+      Start  9: full-multiplayer
+ 6/15 Test  #9: full-multiplayer .................   Passed    0.04 sec
+      Start 10: full-six-players
+ 7/15 Test #10: full-six-players .................   Passed    0.06 sec
+      Start 11: full-scenario-exterminate
+ 8/15 Test #11: full-scenario-exterminate ........   Passed    0.02 sec
+      Start 12: full-scenario-bonus
+ 9/15 Test #12: full-scenario-bonus ..............   Passed    0.02 sec
+      Start 13: full-scenario-hive
+10/15 Test #13: full-scenario-hive ...............   Passed    0.02 sec
+      Start 14: full-scenario-flag
+11/15 Test #14: full-scenario-flag ...............   Passed    0.04 sec
+      Start 15: full-scenario-lemmings
+12/15 Test #15: full-scenario-lemmings ...........   Passed    0.03 sec
+      Start 16: full-scenario-lemmings-failure
+13/15 Test #16: full-scenario-lemmings-failure ...   Passed    0.03 sec
+      Start 17: full-scenario-fire-demon
+14/15 Test #17: full-scenario-fire-demon .........   Passed    0.03 sec
+      Start 18: full-network
+15/15 Test #18: full-network .....................   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 15
+
+Total Test time (real) =   1.62 sec

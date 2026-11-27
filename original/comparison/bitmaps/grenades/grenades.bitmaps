@@ -1,0 +1,58 @@
+#include "../../utils.h"
+#include "../../physical.h"
+#include "grenades"
+#include "grenades_mask"
+
+#define GRENADES_TOSS_SPEED 12
+#define GRENADES_ROLL_SPEED 9
+
+
+Size Grenades::get_size_max() 
+{
+  return context.weaponContext.itemContext.fallingContext.movingContext.sizes[CO_air];
+}
+
+GunXdata Grenades::xdata;
+
+const GunContext Grenades::context = 
+{ /** GunContext **/
+  8, /* shotTime */
+  10, /* ammoInitial */
+  20, /* ammoMax */
+
+  { /** WeaponContext **/
+    False, /* defaultable */
+    { /** ItemContext **/
+      True, /* persists */
+
+      { /** FallingContext **/
+	{/** MovingContext **/
+	  "gray60",False,
+	  "black",False,
+	  
+	  /* animMax */
+	  {0,0,0,0,1},
+	  
+	  /* sizes */
+	  {{0,0},{0,0},{0,0},{0,0},{14,6},},
+	  
+	  /* offsets */
+	  {{0,0},{0,0},{0,0},{0,0},{0,0},},
+	  
+	  /* pixmapBits */
+	  {{0},{0},{0},{0},{(char *)grenades_bits},},
+	  
+	  /* maskBits */
+	  {{0},{0},{0},{0},{(char *)grenades_mask_bits},},
+	  
+	  { /** PhysicalContext **/
+	    1, /* health */
+	    20, /* mass */
+	    A_Grenades, /* classId */
+	    "grenades", /* clas */
+	  },
+	},
+      },
+    },
+  },
+};

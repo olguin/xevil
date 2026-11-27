@@ -1,0 +1,54 @@
+#include "../../utils.h"
+#include "../../physical.h"
+#include "pistol"
+#include "pistol_mask"
+
+Size Pistol::get_size_max() 
+{
+  return context.weaponContext.itemContext.fallingContext.movingContext.sizes[CO_air];
+}
+
+GunXdata Pistol::xdata;
+
+const GunContext Pistol::context = 
+{ /** GunContext **/
+  12, /* shotTime */
+  10, /* ammoInitial */
+  30, /* ammoMax */
+
+  { /** WeaponContext **/
+    True, /* defaultable */
+    { /** ItemContext **/
+      True, /* persists */
+
+      { /** FallingContext **/
+	{/** MovingContext **/
+	  "black",False,
+	  Xvars_BACKGROUND,True,
+	  
+	  /* animMax */
+	  {0,0,0,0,1},
+	  
+	  /* sizes */
+	  {{0,0},{0,0},{0,0},{0,0},{8,7},},
+	  
+	  /* offsets */
+	  {{0,0},{0,0},{0,0},{0,0},{0,0},},
+	  
+	  /* pixmapBits */
+	  {{0},{0},{0},{0},{(char *)pistol_bits},},
+	  
+	  /* maskBits */
+	  {{0},{0},{0},{0},{(char *)pistol_mask_bits},},
+	  
+	  { /** PhysicalContext **/
+	    5, /* health */
+	    7, /* mass */
+	    A_Pistol, /* classId */
+	    "pistol", /* clas */
+	  },
+	},
+      },
+    },
+  },
+};

@@ -1,0 +1,11 @@
+.deps/
+modern/*.o
+modern/*.d
+modern/xevil
+modern/build/
+
+ports/sdl3/build*/
+
+ports/sdl3/dist/
+
+**/__pycache__/

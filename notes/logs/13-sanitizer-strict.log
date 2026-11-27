@@ -1,0 +1,36 @@
+PASS inventory -> Human command -> Doppel::use -> fresh Ninja + Neutral/master
+PASS 250 turns of Ninja movement, shared Machine AI, collision/update lifecycle
+PASS clone death -> Intel::die -> corpse expiry -> Locator deletion
+=================================================================
+==55469==ERROR: AddressSanitizer: alloc-dealloc-mismatch (operator new [] vs operator delete) on 0x621000000100
+==55469==WARNING: Can't read from symbolizer at fd 4
+==55469==WARNING: atos failed to symbolize address "0x1019b0358"
+==55469==WARNING: Can't write to symbolizer at fd 4
+==55469==WARNING: external symbolizer didn't start up correctly!
+==55469==WARNING: Can't write to symbolizer at fd 5
+==55469==WARNING: external symbolizer didn't start up correctly!
+==55469==WARNING: Can't write to symbolizer at fd 6
+==55469==WARNING: external symbolizer didn't start up correctly!
+==55469==WARNING: Can't write to symbolizer at fd 7
+==55469==WARNING: external symbolizer didn't start up correctly!
+==55469==WARNING: Failed to use and restart external symbolizer!
+    #0 0x0001019b0358 in _ZdlPv+0x74 (/Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.asan_osx_dynamic.dylib:arm64e+0x50358)
+    #1 0x000101002bac in Locator::reset()+0x8b0 (/Users/juanpablo/jp/projects/xevil/modern/build/headless-sanitized:arm64+0x10004abac)
+    #2 0x000100fb97c0 in main+0xe30 (/Users/juanpablo/jp/projects/xevil/modern/build/headless-sanitized:arm64+0x1000017c0)
+    #3 0x0001897b3dfc in start+0x1b4c (/usr/lib/dyld:arm64e+0x1fdfc)
+
+0x621000000100 is located 0 bytes inside of 4096-byte region [0x621000000100,0x621000001100)
+allocated by thread T0 here:
+    #0 0x0001019b0068 in _Znam+0x74 (/Library/Developer/CommandLineTools/usr/lib/clang/21/lib/darwin/libclang_rt.asan_osx_dynamic.dylib:arm64e+0x50068)
+    #1 0x000189a88eec in std::__1::strstreambuf::overflow(int)+0xdc (/usr/lib/libc++.1.dylib:arm64e+0x7eec)
+    #2 0x000189a8416c in std::__1::basic_streambuf<char, std::__1::char_traits<char>>::xsputn(char const*, long)+0x94 (/usr/lib/libc++.1.dylib:arm64e+0x316c)
+    #3 0x000100fbb170 in std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>> std::__1::__pad_and_output[abi:nqe210106]<char, std::__1::char_traits<char>>(std::__1::ostreambuf_iterator<char, std::__1::char_traits<char>>, char const*, char const*, char const*, std::__1::ios_base&, char)+0x25c (/Users/juanpablo/jp/projects/xevil/modern/build/headless-sanitized:arm64+0x100003170)
+    #4 0x000100fbab14 in std::__1::basic_ostream<char, std::__1::char_traits<char>>& std::__1::__put_character_sequence[abi:nqe210106]<char, std::__1::char_traits<char>>(std::__1::basic_ostream<char, std::__1::char_traits<char>>&, char const*, unsigned long)+0x294 (/Users/juanpablo/jp/projects/xevil/modern/build/headless-sanitized:arm64+0x100002b14)
+    #5 0x00010103df58 in Item::die()+0x1a0 (/Users/juanpablo/jp/projects/xevil/modern/build/headless-sanitized:arm64+0x100085f58)
+    #6 0x0001010051a4 in Locator::clock()+0x15d8 (/Users/juanpablo/jp/projects/xevil/modern/build/headless-sanitized:arm64+0x10004d1a4)
+    #7 0x000100fb9094 in main+0x704 (/Users/juanpablo/jp/projects/xevil/modern/build/headless-sanitized:arm64+0x100001094)
+    #8 0x0001897b3dfc in start+0x1b4c (/usr/lib/dyld:arm64e+0x1fdfc)
+
+SUMMARY: AddressSanitizer: alloc-dealloc-mismatch (/Users/juanpablo/jp/projects/xevil/modern/build/headless-sanitized:arm64+0x10004abac) in Locator::reset()+0x8b0
+==55469==HINT: if you don't care about these errors you may set ASAN_OPTIONS=alloc_dealloc_mismatch=0
+==55469==ABORTING

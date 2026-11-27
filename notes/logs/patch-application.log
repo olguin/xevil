@@ -1,0 +1,14 @@
+patching file actual.C
+patching file area.C
+patching file game.C
+patching file game.h
+patching file locator.C
+patching file locator.h
+patching file main.C
+patching file physical.C
+patching file ui.C
+patching file utils.C
+patching file utils.h
+patching file world.C
+patching file Makefile.modern
+patching file 'tests/headless.C'

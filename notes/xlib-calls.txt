@@ -1,0 +1,264 @@
+modern/physical.C:56:#define MOVING_EXTRA_VEL_MAX 9
+modern/physical.C:62:#define EXTRA_VEL_DAMP 1
+modern/physical.C:651:  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],pXdata->color[dpyNum]);
+modern/physical.C:652:  XDrawRectangle(xvars.dpy[dpyNum],buffer,xvars.gc[dpyNum],
+modern/physical.C:655:  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],xvars.black[dpyNum]);
+modern/physical.C:878:  extraVel.limit(MOVING_EXTRA_VEL_MAX);
+modern/physical.C:880:  extraVel.damp(EXTRA_VEL_DAMP);
+modern/physical.C:951:      XCopyArea(xvars.dpy[dpyNum],buffer,scratch,xvars.gc[dpyNum],
+modern/physical.C:955:      XCopyArea(xvars.dpy[dpyNum],buffer,scratch,xvars.gc[dpyNum],
+modern/physical.C:964:  XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],mask);
+modern/physical.C:965:  XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],
+modern/physical.C:970:    XCopyArea(xvars.dpy[dpyNum],scratch,
+modern/physical.C:976:    XCopyArea(xvars.dpy[dpyNum],pixmap,
+modern/physical.C:982:  XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],None);
+modern/physical.C:983:  XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],0,0);
+modern/physical.C:1017:	  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],
+modern/physical.C:1019:	  XPoint points[12];
+modern/physical.C:1060:	  XDrawPoints(xvars.dpy[dpyNum],buffer,xvars.gc[dpyNum],points,
+modern/physical.C:1062:	  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],
+modern/physical.C:1084:  XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],mask);
+modern/physical.C:1085:  XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],offset.width,offset.height);
+modern/physical.C:1087:  XCopyArea(xvars.dpy[dpyNum],pixmap,
+modern/physical.C:1093:  XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],None);
+modern/physical.C:1094:  XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],0,0);
+modern/physical.C:1126:      XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],
+modern/physical.C:1128:      XPoint points[12];
+modern/physical.C:1169:      XDrawPoints(xvars.dpy[dpyNum],buffer,xvars.gc[dpyNum],points,
+modern/physical.C:1171:      XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],xvars.black[dpyNum]);
+modern/physical.C:1312:	    XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:1318:							mc->foreWhiteDefault ? 
+modern/physical.C:1324:							mc->backWhiteDefault ?
+modern/physical.C:1329:	    XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:1842:	    XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:1850:	    XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:2112:	XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:2121:	XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:2595:	XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:2600:	       mc->foreWhiteDefault ? xvars.white[dpyNum] : xvars.black[dpyNum]),
+modern/physical.C:2603:	   mc->backWhiteDefault ? xvars.white[dpyNum] : xvars.black[dpyNum]),
+modern/physical.C:2606:	XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:2833:  // Default set gravity.
+modern/physical.C:3808:	    XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:3815:	    XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/physical.C:3933:  // Default set gravity.
+modern/locator.C:42:#define EXTRA_DRAW_ROWS 1  // What are these for??
+modern/locator.C:43:#define EXTRA_DRAW_COLS 1
+modern/locator.C:791:	XCreatePixmap(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/locator.C:792:		      (OL_GRID_COL_MAX + 2 * EXTRA_DRAW_COLS) 
+modern/locator.C:794:		      (OL_GRID_ROW_MAX + 2 * EXTRA_DRAW_ROWS) 
+modern/locator.C:799:	XCreatePixmap(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/locator.C:965:  XCopyArea(xvars.dpy[dpyNum],xdata.buffer[dpyNum],window,xvars.gc[dpyNum],
+modern/ui.C:81:#define EXTENDED_LINE_LENGTH 13
+modern/ui.C:102:  {XK_R11},{XK_Right},{XK_R15},{XK_Down},{XK_R13},
+modern/ui.C:103:  {XK_Left},{XK_R7},{XK_Up},{XK_R9},
+modern/ui.C:104:  {XK_R1},{XK_R2},{XK_R3},
+modern/ui.C:105:  {XK_R4},{XK_R5},{XK_R6},
+modern/ui.C:110:  {XK_KP_5},{XK_KP_6},{XK_KP_3},{XK_KP_2},{XK_KP_1},
+modern/ui.C:111:  {XK_KP_4},{XK_KP_7},{XK_KP_8},{XK_KP_9},
+modern/ui.C:112:  {XK_Find},{XK_Insert},{268500736},
+modern/ui.C:113:  {XK_Select},{XK_Prior},{XK_Next},
+modern/ui.C:118:  {XK_KP_5},{XK_KP_6},{XK_KP_3},{XK_KP_2},{XK_KP_1},
+modern/ui.C:119:  {XK_KP_4},{XK_KP_7},{XK_KP_8},{XK_KP_9},
+modern/ui.C:120:  {XK_Insert},{XK_Home},{XK_Prior},
+modern/ui.C:121:  {XK_Delete},{XK_End},{XK_Next},
+modern/ui.C:126:  {XK_KP_5},{XK_KP_6},{XK_KP_3},{XK_KP_2},{XK_KP_1},
+modern/ui.C:127:  {XK_KP_4},{XK_KP_7},{XK_KP_8},{XK_KP_9},
+modern/ui.C:128:  {XK_Left},{XK_Down},{XK_Right},
+modern/ui.C:129:  {XK_KP_F1},{XK_KP_F2},{XK_KP_F3},
+modern/ui.C:134:  {XK_KP_5},{XK_KP_6},{XK_KP_3},{XK_KP_2},{XK_KP_1},
+modern/ui.C:135:  {XK_KP_4},{XK_KP_7},{XK_KP_8},{XK_KP_9},
+modern/ui.C:136:  {XK_Insert},{XK_Home},{XK_Prior},
+modern/ui.C:137:  {XK_Delete,XK_BackSpace},{XK_End},{XK_Next},
+modern/ui.C:142:  {XK_F31},{XK_Right},{XK_F35},{XK_Down},{XK_F33},
+modern/ui.C:143:  {XK_Left},{XK_F27},{XK_Up},{XK_F29},
+modern/ui.C:144:  {XK_F21},{XK_F22},{XK_F23},
+modern/ui.C:145:  {XK_F24},{XK_F25},{XK_F26},
+modern/ui.C:151:  {XK_KP_5},{XK_KP_6},{XK_KP_3},{XK_KP_2},{XK_KP_1},
+modern/ui.C:152:  {XK_KP_4},{XK_KP_7},{XK_KP_8},{XK_KP_9},
+modern/ui.C:153:  {XK_Help},{XK_Home},{XK_Prior},
+modern/ui.C:154:  {XK_Select},{XK_End},{XK_Next},
+modern/ui.C:160:    {XK_l,XK_l},{XK_semicolon,XK_semicolon},{XK_slash,XK_slash},{XK_period,XK_period},
+modern/ui.C:161:    {XK_m,XK_comma},
+modern/ui.C:162:    {XK_k,XK_k},{XK_i,XK_i},{XK_o,XK_o},{XK_p,XK_bracketleft},
+modern/ui.C:163:    {XK_a},{XK_s},{XK_d},
+modern/ui.C:164:    {XK_z},{XK_x},{XK_c},
+modern/ui.C:207:  weaponCommandDefault[0] = IT_CENTER;
+modern/ui.C:254:  weaponCommandDefault[viewportsNum] = IT_CENTER;
+modern/ui.C:279:	      XClearWindow(xvars.dpy[dpyNum],xdata.controls[dpyNum]);
+modern/ui.C:285:		  XClearWindow(xvars.dpy[dpyNum],
+modern/ui.C:350:  XDestroyWindow(xvars.dpy[dpyNum],
+modern/ui.C:420:    set_value(style == UIsettings::EXTENDED);
+modern/ui.C:427:					   style == UIsettings::EXTENDED);
+modern/ui.C:430:					      style == UIsettings::EXTENDED);
+modern/ui.C:496:	  XKeysymToKeycode(xvars.dpy[dpyNum],
+modern/ui.C:512:	  XKeysymToKeycode(xvars.dpy[dpyNum],right[n][0]);
+modern/ui.C:515:	    XKeysymToKeycode(xvars.dpy[dpyNum],right[n][1]);
+modern/ui.C:518:	    XKeysymToKeycode(xvars.dpy[dpyNum],right[n][0]);
+modern/ui.C:523:	  XKeysymToKeycode(xvars.dpy[dpyNum],
+modern/ui.C:526:	  XKeysymToKeycode(xvars.dpy[dpyNum],
+modern/ui.C:534:	  XKeysymToKeycode(xvars.dpy[dpyNum],left[n][0]);
+modern/ui.C:537:	    XKeysymToKeycode(xvars.dpy[dpyNum],left[n][1]);
+modern/ui.C:540:	    XKeysymToKeycode(xvars.dpy[dpyNum],left[n][0]);
+modern/ui.C:545:	  XKeysymToKeycode(xvars.dpy[dpyNum],
+modern/ui.C:548:	  XKeysymToKeycode(xvars.dpy[dpyNum],
+modern/ui.C:620:void Ui::process_event(int dpyNum,XEvent *event)
+modern/ui.C:750:      XSync(xvars.dpy[dpyNum],False);
+modern/ui.C:799:    XMapWindow(ui->xvars.dpy[dpyNum],ui->xdata.controls[dpyNum]);
+modern/ui.C:801:    XUnmapWindow(ui->xvars.dpy[dpyNum],ui->xdata.controls[dpyNum]);
+modern/ui.C:836:      XMapWindow(ui->xvars.dpy[dpyNum],ui->xdata.learnControls[dpyNum]);
+modern/ui.C:839:    XUnmapWindow(ui->xvars.dpy[dpyNum],ui->xdata.learnControls[dpyNum]);
+modern/ui.C:903:      ui->settings.style = UIsettings::EXTENDED;
+modern/ui.C:964:void Ui::learn_controls_CB(UiP ui,KeyPressPanel *panel,XEvent *event)
+modern/ui.C:978:      << XKeysymToString(XKeycodeToKeysym(ui->xvars.dpy[dpyNum],
+modern/ui.C:1001:      XUnmapWindow(ui->xvars.dpy[dpyNum],ui->xdata.learnControls[dpyNum]);
+modern/ui.C:1034:	  XClearWindow(xvars.dpy[dpyNum],xdata.arenas[viewportNum]);
+modern/ui.C:1043:	  XDrawString(xvars.dpy[dpyNum],xdata.arenas[viewportNum],
+modern/ui.C:1099:		XOpenDisplay(strlen(displayNames[vNum]) ?
+modern/ui.C:1113:	    DefaultScreenOfDisplay(xvars.dpy[xvars.dpyMax]);
+modern/ui.C:1115:	    DefaultScreen(xvars.dpy[xvars.dpyMax]);
+modern/ui.C:1117:	    RootWindowOfScreen(xvars.scr_ptr[xvars.dpyMax]);
+modern/ui.C:1119:	    DefaultVisual(xvars.dpy[xvars.dpyMax],xvars.scr_num[xvars.dpyMax]);
+modern/ui.C:1121:	    DefaultDepthOfScreen(xvars.scr_ptr[xvars.dpyMax]);
+modern/ui.C:1123:	    DefaultColormap(xvars.dpy[xvars.dpyMax],xvars.scr_num[xvars.dpyMax]);
+modern/ui.C:1129:	    XLoadQueryFont(xvars.dpy[xvars.dpyMax],FONT_NAME);
+modern/ui.C:1140:	  XGCValues values;
+modern/ui.C:1146:	    XCreateBitmapFromData(xvars.dpy[xvars.dpyMax],
+modern/ui.C:1150:	    XCreateGC(xvars.dpy[xvars.dpyMax],xvars.root[xvars.dpyMax],
+modern/ui.C:1151:		      GCGraphicsExposures | GCFont | GCForeground | 
+modern/ui.C:1152:		      GCBackground | GCStipple,
+modern/ui.C:1170:	  XColor color;
+modern/ui.C:1175:	    XCreateBitmapFromData(xvars.dpy[xvars.dpyMax],
+modern/ui.C:1179:	    XCreateBitmapFromData(xvars.dpy[xvars.dpyMax],
+modern/ui.C:1183:	    XCreatePixmapCursor(xvars.dpy[xvars.dpyMax],pixmap,mask,
+modern/ui.C:1185:	  XFreePixmap(xvars.dpy[xvars.dpyMax],pixmap);
+modern/ui.C:1186:	  XFreePixmap(xvars.dpy[xvars.dpyMax],mask);
+modern/ui.C:1189:	    XCreateBitmapFromData(xvars.dpy[xvars.dpyMax],
+modern/ui.C:1379:	XCreateSimpleWindow(xvars.dpy[dpyNum],xvars.root[dpyNum],0,0,
+modern/ui.C:1383:      XSelectInput(xvars.dpy[dpyNum],xdata.controls[dpyNum],ExposureMask);
+modern/ui.C:1385:      XSizeHints size_hints;
+modern/ui.C:1390:      XTextProperty windowName, iconName;
+modern/ui.C:1393:      assert(XStringListToTextProperty(&window_name,1,&windowName));
+modern/ui.C:1394:      assert(XStringListToTextProperty(&icon_name,1,&iconName)); 
+modern/ui.C:1396:      XWMHints wm_hints;
+modern/ui.C:1402:      XClassHint class_hints;
+modern/ui.C:1404:      class_hints.res_class = "XEvil";
+modern/ui.C:1406:      XSetWMProperties(xvars.dpy[dpyNum],xdata.controls[dpyNum],
+modern/ui.C:1422:	XCreateSimpleWindow(xvars.dpy[dpyNum],xvars.root[dpyNum],0,0,
+modern/ui.C:1426:      XSelectInput(xvars.dpy[dpyNum],xdata.learnControls[dpyNum],
+modern/ui.C:1427:		   ExposureMask|KeyPressMask);
+modern/ui.C:1429:      XSizeHints size_hints;
+modern/ui.C:1434:      XTextProperty windowName, iconName;
+modern/ui.C:1437:      assert(XStringListToTextProperty(&window_name,1,&windowName));
+modern/ui.C:1438:      assert(XStringListToTextProperty(&icon_name,1,&iconName)); 
+modern/ui.C:1440:      XWMHints wm_hints;
+modern/ui.C:1446:      XClassHint class_hints;
+modern/ui.C:1448:      class_hints.res_class = "XEvil";
+modern/ui.C:1450:      XSetWMProperties(xvars.dpy[dpyNum],xdata.learnControls[dpyNum],
+modern/ui.C:1469:    XCreateSimpleWindow(xvars.dpy[dpyNum],xvars.root[dpyNum],0,0,
+modern/ui.C:1473:  XSizeHints size_hints;
+modern/ui.C:1478:  XTextProperty windowName, iconName;
+modern/ui.C:1479:  char *window_name = "XEvil";  // Will appear on window.
+modern/ui.C:1480:  char *icon_name = "XEvil";
+modern/ui.C:1481:  assert(XStringListToTextProperty(&window_name,1,&windowName));
+modern/ui.C:1482:  assert(XStringListToTextProperty(&icon_name,1,&iconName)); 
+modern/ui.C:1484:  XWMHints wm_hints;
+modern/ui.C:1490:  XClassHint class_hints;
+modern/ui.C:1492:  class_hints.res_class = "XEvil";
+modern/ui.C:1494:  XSetWMProperties(xvars.dpy[dpyNum],xdata.toplevels[viewportNum],
+modern/ui.C:1498:  XSelectInput(xvars.dpy[dpyNum],xdata.toplevels[viewportNum],
+modern/ui.C:1499:	       KeyPressMask | KeyReleaseMask);
+modern/ui.C:1508:  XMapWindow(xvars.dpy[dpyNum],xdata.arenas[viewportNum]);
+modern/ui.C:1509:  XMapWindow(xvars.dpy[dpyNum],xdata.toplevels[viewportNum]);
+modern/ui.C:1543:    TogglePanel::get_unit(xvars.font[dpyNum],EXTENDED_LINE_LENGTH);
+modern/ui.C:1702:    XCreateSimpleWindow(xvars.dpy[dpyNum],
+modern/ui.C:1708://  XSelectInput(xvars.dpy[dpyNum],xdata.arenas[viewportNum],
+modern/ui.C:1709://	       ExposureMask | KeyPressMask | KeyReleaseMask | 
+modern/ui.C:1711:  XSelectInput(xvars.dpy[dpyNum],xdata.arenas[viewportNum],
+modern/ui.C:1893:	  if (settings.style == UIsettings::EXTENDED)
+modern/ui.C:1904:	  if (settings.style == UIsettings::EXTENDED)
+modern/ui.C:1924:      XDefineCursor(xvars.dpy[dpyNum],xdata.arenas[viewportNum],
+modern/ui.C:1936:void Ui::viewport_key_press(int dpyNum,XEvent *event)
+modern/ui.C:1954:	      weaponCommandDefault[viewportNum] = IT_WEAPON_R;
+modern/ui.C:1959:	      weaponCommandDefault[viewportNum] = IT_WEAPON_DN_R;
+modern/ui.C:1964:	      weaponCommandDefault[viewportNum] = IT_WEAPON_DN;
+modern/ui.C:1969:	      weaponCommandDefault[viewportNum] = IT_WEAPON_DN_L;
+modern/ui.C:1974:	      weaponCommandDefault[viewportNum] = IT_WEAPON_L;
+modern/ui.C:1979:	      weaponCommandDefault[viewportNum] = IT_WEAPON_UP_L;
+modern/ui.C:1984:	      weaponCommandDefault[viewportNum] = IT_WEAPON_UP;
+modern/ui.C:1989:	      weaponCommandDefault[viewportNum] = IT_WEAPON_UP_R;
+modern/ui.C:2021:		   == XKeysymToKeycode(xvars.dpy[dpyNum],XK_0))
+modern/ui.C:2035:void Ui::viewport_key_release(int dpyNum,XEvent *event)
+modern/ui.C:2039:  XLookupString(&event->xkey,NULL,0,&keysym,NULL);
+modern/ui.C:2048:	  dispatch(viewportNum,weaponCommandDefault[viewportNum]);
+modern/ui.C:2060:void Ui::viewport_button_press(int viewportNum,XEvent *event)
+modern/ui.C:2078:Dir Ui::key_press_to_dir(int dpyNum,XEvent *event)
+modern/ui.C:2115:  XClearWindow(xvars.dpy[dpyNum],xdata.controls[dpyNum]);
+modern/ui.C:2126:	      XKeycodeToKeysym(xvars.dpy[dpyNum],keycode,i);
+modern/ui.C:2137:  XDrawString(xvars.dpy[dpyNum],xdata.controls[dpyNum],xvars.gc[dpyNum],
+modern/ui.C:2145:  XDrawString(xvars.dpy[dpyNum],xdata.controls[dpyNum],xvars.gc[dpyNum],
+modern/ui.C:2154:      str0 << keysNames[n] << ":  " << XKeysymToString(keymaps[0][n][0][0]);
+modern/ui.C:2155:      if (keymaps[0][n][0][1] && strlen(XKeysymToString(keymaps[0][n][0][1])))
+modern/ui.C:2156:	str0 << ", " << XKeysymToString(keymaps[0][n][0][1]);
+modern/ui.C:2159:	  str0 << ", " << XKeysymToString(keymaps[0][n][1][0]);
+modern/ui.C:2161:	      && strlen(XKeysymToString(keymaps[0][n][1][1])))
+modern/ui.C:2162:	    str0 << ", " << XKeysymToString(keymaps[0][n][1][1]);
+modern/ui.C:2167:      str1 << keysNames[n] << ":  " << XKeysymToString(keymaps[1][n][0][0]);
+modern/ui.C:2168:      if (keymaps[1][n][0][1] && strlen(XKeysymToString(keymaps[1][n][0][1])))
+modern/ui.C:2169:	str1 << ", " << XKeysymToString(keymaps[1][n][0][1]);
+modern/ui.C:2172:	  str1 << ", " << XKeysymToString(keymaps[1][n][1][0]);
+modern/ui.C:2174:	      && strlen(XKeysymToString(keymaps[1][n][1][1])))
+modern/ui.C:2175:	    str1 << ", " << XKeysymToString(keymaps[1][n][1][1]);
+modern/ui.C:2179:      XDrawString(xvars.dpy[dpyNum],xdata.controls[dpyNum],xvars.gc[dpyNum],fontSize.width,
+modern/ui.C:2182:      XDrawString(xvars.dpy[dpyNum],xdata.controls[dpyNum],xvars.gc[dpyNum],
+modern/ui.C:2193:  XDrawString(xvars.dpy[dpyNum],xdata.controls[dpyNum],xvars.gc[dpyNum],fontSize.width,
+modern/ui.C:2198:  XDrawString(xvars.dpy[dpyNum],xdata.controls[dpyNum],xvars.gc[dpyNum],fontSize.width,
+modern/ui.C:2204:    "XEvil copyright (C) 1994 Steve Hardt";
+modern/ui.C:2205:  XDrawString(xvars.dpy[dpyNum],xdata.controls[dpyNum],xvars.gc[dpyNum],fontSize.width,
+modern/ui.C:2211:  XDrawString(xvars.dpy[dpyNum],xdata.controls[dpyNum],xvars.gc[dpyNum],fontSize.width,
+modern/ui.C:2260:  window = XCreateSimpleWindow(xvars.dpy[dpyNum],parent,p.x,p.y,
+modern/ui.C:2263://  XSelectInput(xvars.dpy[dpyNum],window,
+modern/ui.C:2264://	       ExposureMask|KeyPressMask|ButtonPressMask);
+modern/ui.C:2265:  XSelectInput(xvars.dpy[dpyNum],window,eventMask);
+modern/ui.C:2266:  XMapWindow(xvars.dpy[dpyNum],window);
+modern/ui.C:2289:Boolean Panel::process_event(int dpy_num,XEvent *event)
+modern/ui.C:2336:Size TextPanel::get_unit(XFontStruct *font,int cols,int rows)
+modern/ui.C:2355:  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],get_background());
+modern/ui.C:2356:  XFillRectangle(xvars.dpy[dpyNum],get_window(),xvars.gc[dpyNum],0,0,
+modern/ui.C:2358:  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],get_foreground());
+modern/ui.C:2368:	  XDrawString(xvars.dpy[dpyNum],get_window(),
+modern/ui.C:2385:      XSetFillStyle(xvars.dpy[dpyNum],xvars.gc[dpyNum],FillStippled);
+modern/ui.C:2386:      XFillRectangle(xvars.dpy[dpyNum],get_window(),xvars.gc[dpyNum],0,0,
+modern/ui.C:2388:      XSetFillStyle(xvars.dpy[dpyNum],xvars.gc[dpyNum],FillSolid);
+modern/ui.C:2390:  XSetForeground(xvars.dpy[dpyNum],xvars.gc[dpyNum],xvars.black[dpyNum]);
+modern/ui.C:2399:  XClearWindow(xvars.dpy[dpyNum],get_window());
+modern/ui.C:2442:Boolean WritePanel::process_event(int dpy_num,XEvent *event)
+modern/ui.C:2455:	      XLookupString(&event->xkey,buffer,KEYSYM_BUFFER,&keysym,NULL);
+modern/ui.C:2458:	    if ((keysym >= XK_KP_Space && keysym <= XK_KP_9) ||
+modern/ui.C:2459:		(keysym >= XK_space && keysym <= XK_asciitilde))
+modern/ui.C:2474:	    else if (keysym == XK_BackSpace || keysym == XK_Delete)
+modern/ui.C:2488:	    else if (keysym == XK_Return || keysym == XK_KP_Enter 
+modern/ui.C:2489:		     || keysym == XK_Linefeed)
+modern/ui.C:2539:			     void (*cb)(UiP,KeyPressPanel *,XEvent *),
+modern/ui.C:2549:Boolean KeyPressPanel::process_event(int dpy_num,XEvent *event)
+modern/ui.C:2579:Boolean ButtonPanel::process_event(int dpyNum,XEvent *event)
+modern/ui.C:2621:Boolean TogglePanel::process_event(int dpyNum,XEvent *event)
+modern/utils.C:39:  XColor actual,database;
+modern/utils.C:49:       XAllocNamedColor(dpy[dpyNum],cmap[dpyNum],(char *)name,&actual,&database)))
+modern/world.C:1079:	      XCopyArea(xvars.dpy[dpyNum],pix,
+modern/world.C:1088:	      XCopyArea(xvars.dpy[dpyNum],
+modern/world.C:1099:	XCopyArea(xvars.dpy[dpyNum],
+modern/world.C:1107:    XCopyArea(xvars.dpy[dpyNum],
+modern/world.C:1137:	  XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/world.C:1150:	    XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/world.C:1163:	    XCreateBitmapFromData(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/world.C:1180:		    XCreatePixmap(xvars.dpy[dpyNum],xvars.root[dpyNum],
+modern/world.C:1188:		XCopyArea(xvars.dpy[dpyNum],xdata.pixmaps[dpyNum][Wempty],
+modern/world.C:1194:		XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],tempMask);
+modern/world.C:1195:		XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],
+modern/world.C:1197:		XCopyArea(xvars.dpy[dpyNum],tempPixmap,
+modern/world.C:1203:		XSetClipMask(xvars.dpy[dpyNum],xvars.gc[dpyNum],None);
+modern/world.C:1204:		XSetClipOrigin(xvars.dpy[dpyNum],xvars.gc[dpyNum],0,0);
+modern/world.C:1206:	  XFreePixmap(xvars.dpy[dpyNum],tempPixmap);
+modern/world.C:1207:	  XFreePixmap(xvars.dpy[dpyNum],tempMask);
+modern/world.C:1213:	  XCreatePixmapFromBitmapData(xvars.dpy[dpyNum],xvars.root[dpyNum],

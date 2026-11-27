@@ -1,0 +1,141 @@
+#include "../../utils.h"
+#include "../../coord.h"
+#include "../../physical.h"
+#include "../../actual.h"
+
+
+#include "laser_horiz"
+#include "laser_vert"
+
+Size Laser::get_size(Dir dir)
+{
+  return context.movingContext.sizes[dir];
+}
+
+ShotXdata Laser::xdata;
+
+const ShotContext Laser::context = 
+{/** ShotContext **/
+  40, /* damage */
+  40, /* speed */
+
+  {/** MovingContext **/
+    "green4",False,
+    "black",False, 
+    
+    /* animMax */
+    {0,0,0,0,0,0,
+     0,
+     0,0,
+     0,
+     0,0,
+     0,
+     0,0,
+     0,
+     0,0,
+     0,
+     0,0,
+     0,0,
+     0,0,  
+     1,1,1,1,
+     1,1,1,1,
+     1,1,1,1,
+     1,1,1,1,
+   },
+    
+    /* sizes */
+    {{0,0},{0,0},{0,0},{0,0},{0,0},{0,0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},{0},
+     {0},{0},
+     {30,1},{30,1},{30,1},{1,30},
+     {1,30},{1,30},{30,1},{30,1},
+     {30,1},{30,1},{30,1},{1,30},
+     {1,30},{1,30},{30,1},{30,1},
+   },
+
+    /* offsets */
+    {{0,0},{0,0},{0,0},{0,0},{0,0},{0,0},
+     {0,0},
+     {0,0},{0,0},
+     {0,0},
+     {0,0},{0,0},
+     {0,0},
+     {0,0},{0,0},
+     {0,0},
+     {0,0},{0,0},
+     {0,0},
+     {0,0},{0,0},
+     {0,0},{0,0},
+     {0,0},{0,0},
+     {0,0},{0,0},{0,0},{0,0},
+     {0,0},{0,0},{0,0},{0,0},
+     {0,0},{0,0},{0,0},{0,0},
+     {0,0},{0,0},{0,0},{0,0},
+   },
+    
+    /* pixmapBits */
+    {{0},{0},{0},{0},{0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},{0},
+     {0},{0},
+     {(char *)laser_horiz_bits},{(char *)laser_horiz_bits},
+     {(char *)laser_horiz_bits},{(char *)laser_vert_bits},
+     {(char *)laser_vert_bits},{(char *)laser_vert_bits},
+     {(char *)laser_horiz_bits},{(char *)laser_horiz_bits},
+     {(char *)laser_horiz_bits},{(char *)laser_horiz_bits},
+     {(char *)laser_horiz_bits},{(char *)laser_vert_bits},
+     {(char *)laser_vert_bits},{(char *)laser_vert_bits},
+     {(char *)laser_horiz_bits},{(char *)laser_horiz_bits},
+   },
+    
+    /* maskBits */
+    {{0},{0},{0},{0},{0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},{0},
+     {0},{0},
+     {(char *)laser_horiz_bits},{(char *)laser_horiz_bits},
+     {(char *)laser_horiz_bits},{(char *)laser_vert_bits},
+     {(char *)laser_vert_bits},{(char *)laser_vert_bits},
+     {(char *)laser_horiz_bits},{(char *)laser_horiz_bits},
+     {(char *)laser_horiz_bits},{(char *)laser_horiz_bits},
+     {(char *)laser_horiz_bits},{(char *)laser_vert_bits},
+     {(char *)laser_vert_bits},{(char *)laser_vert_bits},
+     {(char *)laser_horiz_bits},{(char *)laser_horiz_bits},
+   },
+
+    {/** PhysicalContext **/
+      1, /* health */
+      0, /* mass */
+      A_Laser, /* classId */
+      "laser", /* clas */
+    },
+  },
+};

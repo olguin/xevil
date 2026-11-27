@@ -1,0 +1,143 @@
+#include "../../utils.h"
+#include "../../coord.h"
+#include "../../physical.h"
+#include "../../actual.h"
+
+
+#include "lance_horiz"
+#include "lance_vert"
+#include "lance_mask_horiz"
+#include "lance_mask_vert"
+
+Size Lance::get_size(Dir dir)
+{
+  return context.movingContext.sizes[dir];
+}
+
+ShotXdata Lance::xdata;
+
+const ShotContext Lance::context = 
+{/** ShotContext **/
+  95, /* damage */
+  40, /* speed */
+
+  {/** MovingContext **/
+    "black",False,
+    "red",False, 
+    
+    /* animMax */
+    {0,0,0,0,0,0,
+     0,
+     0,0,
+     0,
+     0,0,
+     0,
+     0,0,
+     0,
+     0,0,
+     0,
+     0,0,
+     0,0,
+     0,0,  
+     1,1,1,1,
+     1,1,1,1,
+     1,1,1,1,
+     1,1,1,1,
+   },
+    
+    /* sizes */
+    {{0,0},{0,0},{0,0},{0,0},{0,0},{0,0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},{0},
+     {0},{0},
+     {40,1},{40,1},{40,1},{1,40},
+     {1,40},{1,40},{40,1},{40,1},
+     {40,1},{40,1},{40,1},{1,40},
+     {1,40},{1,40},{40,1},{40,1},
+   },
+
+    /* offsets */
+    {{0,0},{0,0},{0,0},{0,0},{0,0},{0,0},
+     {0,0},
+     {0,0},{0,0},
+     {0,0},
+     {0,0},{0,0},
+     {0,0},
+     {0,0},{0,0},
+     {0,0},
+     {0,0},{0,0},
+     {0,0},
+     {0,0},{0,0},
+     {0,0},{0,0},
+     {0,0},{0,0},
+     {0,0},{0,0},{0,0},{0,0},
+     {0,0},{0,0},{0,0},{0,0},
+     {0,0},{0,0},{0,0},{0,0},
+     {0,0},{0,0},{0,0},{0,0},
+   },
+    
+    /* pixmapBits */
+    {{0},{0},{0},{0},{0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},{0},
+     {0},{0},
+     {(char *)lance_horiz_bits},{(char *)lance_horiz_bits},
+     {(char *)lance_horiz_bits},{(char *)lance_vert_bits},
+     {(char *)lance_vert_bits},{(char *)lance_vert_bits},
+     {(char *)lance_horiz_bits},{(char *)lance_horiz_bits},
+     {(char *)lance_horiz_bits},{(char *)lance_horiz_bits},
+     {(char *)lance_horiz_bits},{(char *)lance_vert_bits},
+     {(char *)lance_vert_bits},{(char *)lance_vert_bits},
+     {(char *)lance_horiz_bits},{(char *)lance_horiz_bits},
+   },
+    
+    /* maskBits */
+    {{0},{0},{0},{0},{0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},
+     {0},{0},
+     {0},{0},
+     {0},{0},
+     {(char *)lance_mask_horiz_bits},{(char *)lance_mask_horiz_bits},
+     {(char *)lance_mask_horiz_bits},{(char *)lance_mask_vert_bits},
+     {(char *)lance_mask_vert_bits},{(char *)lance_mask_vert_bits},
+     {(char *)lance_mask_horiz_bits},{(char *)lance_mask_horiz_bits},
+     {(char *)lance_mask_horiz_bits},{(char *)lance_mask_horiz_bits},
+     {(char *)lance_mask_horiz_bits},{(char *)lance_mask_vert_bits},
+     {(char *)lance_mask_vert_bits},{(char *)lance_mask_vert_bits},
+     {(char *)lance_mask_horiz_bits},{(char *)lance_mask_horiz_bits},
+   },
+
+    {/** PhysicalContext **/
+      1, /* health */
+      0, /* mass */
+      A_Lance, /* classId */
+      "lance", /* clas */
+    },
+  },
+};

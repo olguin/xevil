@@ -1,0 +1,49 @@
+#include "../../utils.h"
+#include "../../coord.h"
+#include "../../physical.h"
+#include "../../actual.h"
+#include "star"
+#include "star_b"
+
+
+Size Star::get_size() 
+{
+  return context.movingContext.sizes[CO_air];
+}
+
+
+ShotXdata Star::xdata;
+
+
+const ShotContext Star::context = 
+{/** ShotContext **/
+  50, /* damage */
+  13, /* speed */
+
+  {/** MovingContext **/
+    "gray90",False,
+    "black",True,
+    
+    /* animMax */
+    {0,0,0,0,2},
+    
+    /* sizes */
+    {{0,0},{0,0},{0,0},{0,0},{7,7},},
+
+    /* offsets */
+    {{0,0},{0,0},{0,0},{0,0},{0,0},},
+    
+    /* pixmapBits */
+    {{0},{0},{0},{0},{(char *)star_bits,(char *)star_b_bits},},
+    
+    /* maskBits */
+    {{0},{0},{0},{0},{(char *)star_bits,(char *)star_b_bits},},
+
+    {/* PhysicalContext */
+      1, /* health */
+      0, /* mass */
+      A_Star, /* classId */
+      "star", /* clas */
+    },
+  },
+};

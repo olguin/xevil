@@ -1,0 +1,47 @@
+Test project /Users/juanpablo/jp/projects/xevil/ports/sdl3/build-sanitized
+      Start  1: bitmap-mask-copy
+ 1/21 Test  #1: bitmap-mask-copy .................   Passed    0.08 sec
+      Start  2: gameplay-render-smoke
+ 2/21 Test  #2: gameplay-render-smoke ............   Passed    1.55 sec
+      Start  3: ai-render-smoke
+ 3/21 Test  #3: ai-render-smoke ..................   Passed    1.46 sec
+      Start  4: full-menus
+ 4/21 Test  #4: full-menus .......................   Passed    0.46 sec
+      Start  5: full-demo
+ 5/21 Test  #5: full-demo ........................   Passed    0.65 sec
+      Start  6: full-shutdown
+ 6/21 Test  #6: full-shutdown ....................   Passed    0.09 sec
+      Start  7: full-refill
+ 7/21 Test  #7: full-refill ......................   Passed    0.13 sec
+      Start  8: full-lives
+ 8/21 Test  #8: full-lives .......................   Passed    0.26 sec
+      Start  9: full-modes
+ 9/21 Test  #9: full-modes .......................   Passed    0.17 sec
+      Start 10: full-transition
+10/21 Test #10: full-transition ..................   Passed    0.12 sec
+      Start 11: full-multiplayer
+11/21 Test #11: full-multiplayer .................   Passed    0.15 sec
+      Start 12: full-six-players
+12/21 Test #12: full-six-players .................   Passed    0.28 sec
+      Start 13: full-scenario-exterminate
+13/21 Test #13: full-scenario-exterminate ........   Passed    0.12 sec
+      Start 14: full-scenario-bonus
+14/21 Test #14: full-scenario-bonus ..............   Passed    0.11 sec
+      Start 15: full-scenario-bonus-timeout
+15/21 Test #15: full-scenario-bonus-timeout ......   Passed    0.18 sec
+      Start 16: full-scenario-hive
+16/21 Test #16: full-scenario-hive ...............   Passed    0.11 sec
+      Start 17: full-scenario-flag
+17/21 Test #17: full-scenario-flag ...............   Passed    0.22 sec
+      Start 18: full-scenario-lemmings
+18/21 Test #18: full-scenario-lemmings ...........   Passed    0.13 sec
+      Start 19: full-scenario-lemmings-failure
+19/21 Test #19: full-scenario-lemmings-failure ...   Passed    0.12 sec
+      Start 20: full-scenario-fire-demon
+20/21 Test #20: full-scenario-fire-demon .........   Passed    0.12 sec
+      Start 21: full-network
+21/21 Test #21: full-network .....................   Passed    0.06 sec
+
+100% tests passed, 0 tests failed out of 21
+
+Total Test time (real) =   7.09 sec

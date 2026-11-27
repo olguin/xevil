@@ -1,0 +1,60 @@
+#include "../../utils.hh"
+#include "../../physical.hh"
+#include "f_thrower"
+#include "f_thrower_mask"
+
+
+#define F_THROWER_FIRE_TIME 7
+
+
+Size FThrower::get_size_max() 
+{
+  return context.weaponContext.itemContext.fallingContext.movingContext.sizes[CO_air];
+}
+
+
+GunXdata FThrower::xdata;
+
+
+const GunContext FThrower::context = 
+{ /** GunContext **/
+  1, /* shotTime */
+  80, /* ammoInitial */
+  150, /* ammoMax */
+
+  { /** WeaponContext **/
+    True, /* defaultable */
+    { /** ItemContext **/
+      True, /* persists */
+
+      { /** FallingContext **/
+	{/** MovingContext **/
+	  "black",False,
+	  "blue2",True,
+	  
+	  /* animMax */
+	  {0,0,0,0,1},
+	  
+	  /* sizes */
+	  {{0,0},{0,0},{0,0},{0,0},{14,13},},
+	  
+	  /* offsets */
+	  {{0,0},{0,0},{0,0},{0,0},{0,0},},
+	  
+	  /* pixmapBits */
+	  {{0},{0},{0},{0},{(char *)f_thrower_bits},},
+	  
+	  /* maskBits */
+	  {{0},{0},{0},{0},{(char *)f_thrower_mask_bits},},
+	  
+	  { /** PhysicalContext **/
+	    5, /* health */
+	    25, /* mass */
+	    A_FThrower, /* classId */
+	    "flame-thrower", /* clas */
+	  },
+	},
+      },
+    },
+  },
+};

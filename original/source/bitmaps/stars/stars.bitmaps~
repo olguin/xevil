@@ -1,0 +1,54 @@
+#include "../../utils.h"
+#include "../../physical.h"
+#include "stars"
+
+
+Size Stars::get_size_max() 
+{
+  return context.weaponContext.itemContext.fallingContext.movingContext.sizes[CO_air];
+}
+
+GunXdata Stars::xdata;
+
+const GunContext Stars::context = 
+{ /** GunContext **/
+  10, /* shotTime */
+  10, /* ammoInitial */
+  40, /* ammoMax */
+
+  { /** WeaponContext **/
+    True, /* defaultable */
+    { /** ItemContext **/
+      True, /* persists */
+
+      { /** FallingContext **/
+	{/** MovingContext **/
+	  "gray90",False,
+	  "black",True,
+	  
+	  /* animMax */
+	  {0,0,0,0,1},
+	  
+	  /* sizes */
+	  {{0,0},{0,0},{0,0},{0,0},{18,12},},
+	  
+	  /* offsets */
+	  {{0,0},{0,0},{0,0},{0,0},{0,0},},
+	  
+	  /* pixmapBits */
+	  {{0},{0},{0},{0},{(char *)stars_bits},},
+	  
+	  /* maskBits */
+	  {{0},{0},{0},{0},{(char *)stars_bits},},
+	  
+	  { /** PhysicalContext **/
+	    3, /* health */
+	    5, /* mass */
+	    A_Stars, /* classId */
+	    "stars", /* clas */
+	  },
+	},
+      },
+    },
+  },
+};

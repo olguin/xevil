@@ -1,0 +1,14 @@
+// Only included by actual.cc
+#include "../../utils.h"
+#include "../../coord.h"
+#include "../../physical.h"
+
+#define EXPLOSION_VISIBLE_RADIUS 20
+
+const PhysicalContext Explosion::context = 
+{/** PhysicalContext **/
+  0, /* health */
+  0, /* mass */
+  A_Explosion, /* classId */
+  "explosion", /* clas */
+};

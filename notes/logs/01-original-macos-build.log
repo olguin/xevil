@@ -1,0 +1,8 @@
+g++ -O  -DUSE_RANDOM -DPROTECTED_IS_PUBLIC  -o main.o -c main.C 
+In file included from main.C:27:
+./utils.h:49:10: fatal error: 'X11/X.h' file not found
+   49 | #include <X11/X.h>
+      |          ^~~~~~~~~
+1 error generated.
+make[1]: *** [main.o] Error 1
+make: *** [i386-linux] Error 2

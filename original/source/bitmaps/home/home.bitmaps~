@@ -1,0 +1,45 @@
+#include "../../utils.h"
+#include "../../coord.h"
+#include "../../physical.h"
+#include "home"
+#include "home_mask"
+
+#define HOME_RADIUS 21
+
+
+Size Home::get_size() 
+{
+  return context.sizes[CO_air];
+}
+
+
+MovingXdata Home::xdata;
+
+
+const MovingContext Home::context = 
+{ /** MovingContext **/
+  "brown",False,
+  "black",True,
+  
+  /* animMax */
+  {0,0,0,0,1},
+  
+  /* sizes */
+  {{0,0},{0,0},{0,0},{0,0},{26,27},},
+  
+  /* offsets */
+  {{0,0},{0,0},{0,0},{0,0},{0,0},},
+  
+  /* pixmapBits */
+  {{0},{0},{0},{0},{(char *)home_bits},},
+  
+  /* maskBits */
+  {{0},{0},{0},{0},{(char *)home_mask_bits},},
+  
+  { /** PhysicalContext **/
+    0, /* health */
+    0, /* mass */
+    A_Home, /* classId */
+    "home", /* clas */
+  },
+};

@@ -1,0 +1,58 @@
+#include "../../utils.h"
+#include "../../physical.h"
+#include "launcher"
+#include "launcher_mask"
+
+
+Size Launcher::get_size_max() 
+{
+  Size ret;
+  ret.width = 20;
+  ret.height = 9;
+  return ret;
+}
+
+GunXdata Launcher::xdata;
+
+const GunContext Launcher::context = 
+{ /** GunContext **/
+  5, /* shotTime */
+  10, /* ammoInitial */
+  20, /* ammoMax */
+
+  { /** WeaponContext **/
+    True, /* defaultable */
+    { /** ItemContext **/
+      True, /* persists */
+
+      { /** FallingContext **/
+	{/** MovingContext **/
+	  "black",False,
+	  "gray",True,
+	  
+	  /* animMax */
+	  {0,0,0,0,1},
+	  
+	  /* sizes */
+	  {{0,0},{0,0},{0,0},{0,0},{19,12},},
+	  
+	  /* offsets */
+	  {{0,0},{0,0},{0,0},{0,0},{0,0},},
+	  
+	  /* pixmapBits */
+	  {{0},{0},{0},{0},{(char *)launcher_bits},},
+	  
+	  /* maskBits */
+	  {{0},{0},{0},{0},{(char *)launcher_mask_bits},},
+	  
+	  { /** PhysicalContext **/
+	    3, /* health */
+	    20, /* mass */
+	    A_Launcher, /* classId */
+	    "launcher", /* clas */
+	  },
+	},
+      },
+    },
+  },
+};

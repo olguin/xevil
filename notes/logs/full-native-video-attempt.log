@@ -1,0 +1,4 @@
+Packaged native launch exited 134 (SIGABRT) before Game initialization.
+Diagnostic stack: _RegisterApplication -> NSApplication sharedApplication -> Cocoa_RegisterApp -> SDL_VideoInit.
+Unbundled full executable reports unavailable display services; see full-native-unbundled.log.
+Packaged dummy/software mode tests pass; native window/input remains unverified.

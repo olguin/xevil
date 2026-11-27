@@ -1,0 +1,11 @@
+[ 13%] Built target xevil15_game
+[ 30%] Built target sdl_drawing
+[ 52%] Built target xevil15_core
+[ 60%] Built target drawing-test
+[ 65%] Building CXX object CMakeFiles/sdl_native.dir/network.cpp.o
+[ 73%] Built target xevil-sdl3-arena
+[ 78%] Linking CXX static library libsdl_native.a
+[ 86%] Built target sdl_native
+[ 91%] Building CXX object CMakeFiles/xevil-sdl3.dir/main.cpp.o
+[ 95%] Linking CXX executable xevil-sdl3
+[100%] Built target xevil-sdl3

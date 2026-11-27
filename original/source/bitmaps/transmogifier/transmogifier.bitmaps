@@ -1,0 +1,50 @@
+#include "../../utils.h"
+#include "../../physical.h"
+#include "transmogifier"
+#include "transmogifier_mask"
+
+
+Size Transmogifier::get_size_max() 
+{
+  return context.itemContext.fallingContext.movingContext.sizes[CO_air];
+}
+
+AutoUseXdata Transmogifier::xdata;
+
+const AutoUseContext Transmogifier::context = 
+{ /** AutoUseContext **/
+  False, /* humansOnly */
+
+  { /** ItemContext **/
+    True, /* persists */
+      
+      { /** FallingContext **/
+	{/** MovingContext **/
+	  "black",True,
+	    "brown2",False,
+	    
+	    /* animMax */
+	    {0,0,0,0,1},
+	    
+	    /* sizes */
+	    {{0,0},{0,0},{0,0},{0,0},{28,18},},
+	    
+	    /* offsets */
+	    {{0,0},{0,0},{0,0},{0,0},{0,0},},
+	    
+	    /* pixmapBits */
+	    {{0},{0},{0},{0},{(char *)transmogifier_bits},},
+	    
+	    /* maskBits */
+	    {{0},{0},{0},{0},{(char *)transmogifier_mask_bits},},
+	    
+	    { /** PhysicalContext **/
+	      5, /* health */
+		2, /* mass */
+		A_Transmogifier, /* classId */
+		"transmogifier", /* clas */
+	      },
+	  },
+	},
+    },
+};

@@ -1,0 +1,4 @@
+PASS inventory -> Human command -> Doppel::use -> fresh Ninja + Neutral/master
+PASS 250 turns of Ninja movement, shared Machine AI, collision/update lifecycle
+PASS clone death -> Intel::die -> corpse expiry -> Locator deletion
+PASS Locator reset

@@ -1,0 +1,217 @@
+original/source/game.h:48:class GameStats {
+original/source/game.h:65:class GameObjects {
+original/source/game.h:80:  /* EFFECTS: Choose how many of each class of objects to use for the 
+original/source/game.h:111:class Game {
+original/source/game.h:170:  /* EFFECTS: Create a Physical of a class in classIds or choose randomly if
+original/source/game.h:174:  /* EFFECTS: Create a Physical of class classId. */
+original/source/game.h:241:     a body of class classId. */
+original/source/ui.h:68:class Ui;
+original/source/ui.h:85:class UIsettings {
+original/source/ui.h:100:class TextPanel;
+original/source/ui.h:101:class TogglePanel;
+original/source/ui.h:102:class KeyPressPanel;
+original/source/ui.h:104:class Ui {
+original/source/ui.h:386:class Panel {
+original/source/ui.h:434:class TextPanel: public Panel {
+original/source/ui.h:459:class WritePanel : public TextPanel {
+original/source/ui.h:490:class KeyPressPanel: public TextPanel {
+original/source/ui.h:508:class ButtonPanel: public TextPanel {
+original/source/ui.h:526:class TogglePanel: public TextPanel {
+original/source/ui.C:2:// Also has class Panel.
+original/source/ui.C:368:Boolean Ui::command_repeatable(ITcommand command)
+original/source/ui.C:694:void Ui::clock()
+original/source/ui.C:1025:void Ui::draw(int viewportNum,Boolean changedOnly)
+original/source/ui.C:1404:      class_hints.res_class = "XEvil";
+original/source/ui.C:1448:      class_hints.res_class = "XEvil";
+original/source/ui.C:1492:  class_hints.res_class = "XEvil";
+original/source/ui.C:1842:void Ui::update_statuses(int viewportNum)
+original/source/ui.C:2524:void WritePanel::update_message()
+original/source/world.h:75:class Blueprints;
+original/source/world.h:80:class World {
+original/source/locator.h:56:class Intel;
+original/source/locator.h:58:class Physical;
+original/source/locator.h:60:class Human;
+original/source/locator.h:62:class Enemy;
+original/source/locator.h:64:class Neutral;
+original/source/locator.h:87:class Locator;
+original/source/locator.h:88:class OLgridEntry;
+original/source/locator.h:89:class OLshadowEntry;
+original/source/locator.h:92:class OLentry {
+original/source/locator.h:93:  friend class Locator;
+original/source/locator.h:94:  friend class OLgridEntry; 
+original/source/locator.h:95:  friend class OLshadowEntry;
+original/source/locator.h:96:  friend class PhysicalIter;
+original/source/locator.h:116:class OLgridEntry {
+original/source/locator.h:150:class OLshadowEntry {
+original/source/locator.h:186:class Incarnator {
+original/source/locator.h:202:class PhysicalIter {
+original/source/locator.h:208:  /* REQUIRES: Must be called outside of Locator::clock.  The Locator must 
+original/source/locator.h:219:class Locator {
+original/source/locator.h:226:  friend class Incarnator;
+original/source/locator.h:227:  friend class PhysicalIter;
+original/source/game.C:58:#define VERSION "1.5"
+original/source/game.C:323:void GameStats::clock()
+original/source/game.C:672:void Game::clock()
+original/source/game.C:1506:	  // Aliens are created in Game::clock.
+original/source/game.C:1688:  // Force Game::clock to set Ui::set_intels_playing().
+original/source/game.C:2134:  msg << "XEvil version " << VERSION 
+original/source/game.C:2141:  cout << "XEvil version " << VERSION << 
+original/source/world.C:92:class Blueprints {
+original/source/world.C:701:void World::draw(Drawable buffer,Xvars &xvars,int dpyNum,const Box &box)
+original/source/world.C:718:void World::draw(Drawable buffer,Xvars &xvars,int dpyNum,const Area &area)
+original/source/world.C:1062:void World::draw_square(Drawable buffer,Xvars &xvars,int dpyNum,const Loc &l,
+original/source/physical.C:372:void Physical::collide(PhysicalP) {}
+original/source/physical.C:376:void Physical::act()
+original/source/physical.C:423:void Physical::update()
+original/source/physical.C:429:  // Fire damage is now in Physical::act
+original/source/physical.C:440:void Physical::die() 
+original/source/physical.C:506:Boolean Physical::ready()
+original/source/physical.C:618:void Protection::follow(const Area &aBaseNext)
+original/source/physical.C:641:void Protection::draw(Drawable buffer,Xvars &xvars,int dpyNum,const Area &bufArea)
+original/source/physical.C:660:void Protection::act()
+original/source/physical.C:669:  Physical::act();
+original/source/physical.C:674:void Protection::update()
+original/source/physical.C:678:  Physical::update();
+original/source/physical.C:875:void Moving::act()
+original/source/physical.C:887: Physical::act();
+original/source/physical.C:892:void Moving::update()
+original/source/physical.C:926:  Physical::update();
+original/source/physical.C:931:void Moving::draw(Drawable buffer,Xvars &xvars,int dpyNum,const Area &bufArea)
+original/source/physical.C:1071:void Moving::draw(Drawable buffer,Xvars &xvars,int dpyNum,const Area &bufArea)
+original/source/physical.C:1187:void Moving::collide(PhysicalP other)
+original/source/physical.C:1205:void Moving::die()
+original/source/physical.C:1215:  Physical::die();
+original/source/physical.C:1227:void Moving::update_next()
+original/source/physical.C:1427:void Shot::collide(PhysicalP other)
+original/source/physical.C:1433:  // Will kill_self() in ::act().
+original/source/physical.C:1449:void Shot::act()
+original/source/physical.C:1454:  Moving::act();
+original/source/physical.C:1470:void Falling::act()
+original/source/physical.C:1492:  Moving::act();
+original/source/physical.C:1521:void Touchable::act()
+original/source/physical.C:1543:  Falling::act();
+original/source/physical.C:1557:void Heavy::collide(PhysicalP other)
+original/source/physical.C:1570:  Falling::collide(other);
+original/source/physical.C:1620:void Item::follow_user(const Pos &pos,Dir)
+original/source/physical.C:1627:void Item::taken(PhysicalP p) 
+original/source/physical.C:1640:  // Can happen in update phase (from User::die).  
+original/source/physical.C:1685:void Item::use(PhysicalP)
+original/source/physical.C:1692:void Item::act()
+original/source/physical.C:1695:  Falling::act();
+original/source/physical.C:1700:void Item::die()
+original/source/physical.C:1717: Falling::die();
+original/source/physical.C:1741:void AutoUse::collide(PhysicalP other)
+original/source/physical.C:1750:    Item::collide(other);
+original/source/physical.C:1774:void Shield::use(PhysicalP p)
+original/source/physical.C:1791:  AutoUse::use(p);
+original/source/physical.C:1861:void Animated::update()
+original/source/physical.C:1869: Item::update();
+original/source/physical.C:1903:Boolean Weapon::ready()
+original/source/physical.C:1938:void Weapon::take_ammo_from(WeaponP other)
+original/source/physical.C:1973:Boolean Cutter::ready()
+original/source/physical.C:2036:void Cutter::follow_user(const Pos &userMiddle,Dir userDir)
+original/source/physical.C:2088:void Cutter::collide(PhysicalP other)
+original/source/physical.C:2100:    Weapon::collide(other);
+original/source/physical.C:2133:void Cutter::update()
+original/source/physical.C:2136:  Weapon::update();
+original/source/physical.C:2275:void Creature::act()
+original/source/physical.C:2328:	cerr << "Warning: Creature::act(): Corpse with non-NULL intelligence."
+original/source/physical.C:2333: Moving::act();
+original/source/physical.C:2338:void Creature::update()
+original/source/physical.C:2371:      // All before Moving::update.
+original/source/physical.C:2381:  Moving::update();
+original/source/physical.C:2386:void Creature::die()
+original/source/physical.C:2437:  Moving::die();
+original/source/physical.C:2715:void Grounded::act()
+original/source/physical.C:2718:  Creature::act();
+original/source/physical.C:2798:void Suicide::act()
+original/source/physical.C:2801:  Creature::act();
+original/source/physical.C:2819:void Hopping::act()
+original/source/physical.C:2984: Creature::act();
+original/source/physical.C:3126:void User::act() 
+original/source/physical.C:3128:  Creature::act(); 
+original/source/physical.C:3326:void User::collide(PhysicalP other) 
+original/source/physical.C:3329:    Creature::collide(other);
+original/source/physical.C:3396:void User::die()
+original/source/physical.C:3399:  Creature::die();
+original/source/physical.C:3539:void Fighter::act() 
+original/source/physical.C:3542:  Creature::act();
+original/source/physical.C:3741:void Fighter::update() 
+original/source/physical.C:3744:  Creature::update();
+original/source/physical.C:3756:void Fighter::collide(PhysicalP other)
+original/source/physical.C:3759:    Creature::collide(other);
+original/source/physical.C:3894:void Walking::act()
+original/source/physical.C:3897:  Creature::act();
+original/source/physical.C:4117:void Sticky::act() 
+original/source/physical.C:4120:  Creature::act();
+original/source/physical.C:4460:void Flying::act() 
+original/source/physical.C:4463:  Creature::act();
+original/source/physical.C:4603:Boolean BuiltIn::ready()
+original/source/physical.C:4610:void BuiltIn::act()
+original/source/physical.C:4613:  Creature::act();
+original/source/physical.C:4645:  return Intel::command_weapon_to_dir_8(command);
+original/source/physical.C:4671:void Hugger::act() 
+original/source/physical.C:4674:  Creature::act();
+original/source/physical.C:4742:void Hugger::collide(PhysicalP other)
+original/source/physical.C:4781:  Creature::collide(other);
+original/source/intel.h:48:class Physical;
+original/source/intel.h:90:// Remember Intel::die
+original/source/intel.h:115:class Intel {
+original/source/intel.h:234:class Human: public Intel {
+original/source/intel.h:260:class Machine: public Intel {
+original/source/intel.h:332:class Enemy: public Machine {
+original/source/intel.h:346:class Neutral: public Machine {
+original/source/intel.h:360:class LemmingIntel: public Neutral {
+original/source/intel.h:367:  /* NOTE: Does not call Neutral::clock. */
+original/source/locator.C:304:void Locator::draw(Drawable window,Xvars &xvars,int dpyNum,const Box &room)
+original/source/locator.C:439:void Locator::clock()
+original/source/locator.C:464:  /* Collision phase.  Physical::collide will be called at most once for any
+original/source/locator.C:499:     call die and check for die_called().  Hack in Frog::die. */
+original/source/locator.C:922:void Locator::draw_area(Drawable window,Xvars &xvars,int dpyNum,
+original/source/intel.C:195:Dir Intel::command_weapon_to_dir_4(ITcommand command)
+original/source/intel.C:213:Dir Intel::command_weapon_to_dir_8(ITcommand command)
+original/source/intel.C:260:void Intel::die()
+original/source/intel.C:295:void Intel::clock(PhysicalP p)
+original/source/intel.C:420:void Human::clock(PhysicalP p)
+original/source/intel.C:425:  Intel::clock(p);
+original/source/intel.C:505:void Machine::clock(PhysicalP p)
+original/source/intel.C:734:  Intel::clock(p);
+original/source/intel.C:1305:void LemmingIntel::clock(PhysicalP p)
+original/source/intel.C:1318:  // NOTE: Skipping Machine::clock.
+original/source/intel.C:1319:  Intel::clock(p);
+original/source/physical.h:63:class Protection;
+original/source/physical.h:68:/* The parent class of all physical objects. */
+original/source/physical.h:78:class Physical {
+original/source/physical.h:335:// Not a subclass of Moving because we don't want to worry about hitting 
+original/source/physical.h:343:class ProtectionXdata {
+original/source/physical.h:352:class Protection : public Physical {
+original/source/physical.h:414:class MovingXdata {
+original/source/physical.h:424:class Moving: public Physical {
+original/source/physical.h:466:     called outside of Locator::clock. */
+original/source/physical.h:579:class Shot: public Moving {
+original/source/physical.h:621:class Falling: public Moving {
+original/source/physical.h:642:class Touchable: public Falling {
+original/source/physical.h:676:class Heavy: public Falling {
+original/source/physical.h:704:class Item: public Falling {
+original/source/physical.h:745:     collide phase. (see AutoUse::collide)  Calls up the tree. */
+original/source/physical.h:775:// WARNING: All children of this class must be able to be used by a non-user.
+original/source/physical.h:783:class AutoUse : public Item {
+original/source/physical.h:809:class Shield: public AutoUse {
+original/source/physical.h:846:class AnimatedXdata {
+original/source/physical.h:856:class Animated: public Item {
+original/source/physical.h:898:class Weapon;
+original/source/physical.h:902:class Weapon: public Item {
+original/source/physical.h:973:class CutterXdata {
+original/source/physical.h:983:class Cutter: public Weapon {
+original/source/physical.h:1066:class Creature: public Moving {
+original/source/physical.h:1213:class Grounded: public virtual Creature {
+original/source/physical.h:1233:class Suicide: public virtual Creature {
+original/source/physical.h:1255:class Hopping: public virtual Creature {
+original/source/physical.h:1277:class User: public virtual Creature {
+original/source/physical.h:1360:class FighterXdata {
+original/source/physical.h:1370:class Fighter: public virtual Creature {
+original/source/physical.h:1425:class Walking: public virtual Creature {
+original/source/physical.h:1453:class Sticky: public virtual Creature {
+original/source/physical.h:1499:class Flying: public virtual Creature {
+original/source/physical.h:1528:class BuiltIn: public virtual Creature {
+original/source/physical.h:1578:class Hugger: public virtual Creature {
